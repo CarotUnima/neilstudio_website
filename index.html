@@ -5,17 +5,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Neil Studio | Creative Digital Media & Multi-Platform App Development</title>
   
-  <meta name="description" content="Neil Studio is an innovative technology and digital media studio specializing in smart mobile utility applications and vibrant multi-platform social ecosystems.">
-  <meta name="keywords" content="Neil Studio, Auto Clicker, Edge Lighting, Android Apps, Digital Media, Content Creation, neilstudio.click">
+  <meta name="description" content="Neil Studio is an innovative technology and digital media studio specializing in smart Android micro-utilities like Roof Pitch &amp; Rafter Calculator, Auto Clicker, and Edge Lighting.">
+  <meta name="keywords" content="Neil Studio, Roof Pitch Calculator, Rafter Calculator, Auto Clicker, Edge Lighting, Android Micro-Apps, Digital Media, neilstudio.click">
   <meta name="author" content="Neil Studio">
   <link rel="canonical" href="https://neilstudio.click/">
   
   <!-- Open Graph / Social Cards -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://neilstudio.click/">
-  <meta property="og:title" content="Neil Studio | Digital Media & Technology Innovation">
-  <meta property="og:description" content="Discover smart mobile utilities and innovative digital content ecosystems crafted by Neil Studio.">
-  <meta property="og:image" content="assets/banner-autoclicker.jpg">
+  <meta property="og:title" content="Neil Studio | Smart Android Micro-Apps &amp; Digital Experiences">
+  <meta property="og:description" content="Discover smart offline Android utilities and digital content ecosystems crafted by Neil Studio.">
+  <meta property="og:image" content="https://neilstudio.click/assets/banner-roofpitch.svg">
+
+  <!-- Structured Data (Organization & WebSite) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Neil Studio",
+        "url": "https://neilstudio.click/",
+        "logo": "https://neilstudio.click/assets/logo.png",
+        "email": "neilstudio.feedback@gmail.com"
+      },
+      {
+        "@type": "WebSite",
+        "name": "Neil Studio",
+        "url": "https://neilstudio.click/"
+      }
+    ]
+  }
+  </script>
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -45,7 +66,7 @@
         <ul class="nav-menu" id="navMenu">
           <li><a href="#about" class="nav-link">About Us</a></li>
           <li><a href="#services" class="nav-link">Ecosystem</a></li>
-          <li><a href="#apps" class="nav-link">Featured Apps</a></li>
+          <li><a href="apps/index.html" class="nav-link">Apps</a></li>
           <li><a href="policies/index.html" class="nav-link">Policies</a></li>
           <li><a href="#contact" class="nav-cta">Contact & Partner</a></li>
         </ul>
@@ -192,7 +213,37 @@
         </div>
 
         <div class="apps-grid">
-          <!-- App 1: Auto Clicker -->
+          <!-- App 1: Roof Pitch & Rafter Calculator -->
+          <div class="app-card">
+            <img src="assets/banner-roofpitch.svg" alt="Roof Pitch &amp; Rafter Calculator Blueprint Banner" class="app-banner">
+            <div class="app-content">
+              <div class="app-header">
+                <img src="assets/icon-roofpitch.svg" alt="Roof Pitch &amp; Rafter Calculator Icon" class="app-icon">
+                <div class="app-title-area">
+                  <h3>Roof Pitch &amp; Rafter Calc</h3>
+                  <span class="app-badge badge-new">Construction • Coming Soon</span>
+                </div>
+              </div>
+              <p class="app-desc">
+                Jobsite-ready <strong>roof pitch calculator</strong> and rafter length calculator with a live 2D Blueprint diagram, roof slope angles, pitch multiplier, and shingle estimator.
+              </p>
+              <ul class="app-features">
+                <li>Live 2D Gable &amp; Shed roof cross-section with overhang tails</li>
+                <li>X:12 Pitch, Slope Angle (°), Grade %, Multiplier &amp; Roof Area</li>
+                <li>Plumb Cut &amp; Seat Cut angles + 0%/10%/15% waste estimate</li>
+                <li>Zero-drift Imperial (ft/in 1/16") &amp; Metric (m/cm/mm) toggle</li>
+              </ul>
+              <div class="app-footer">
+                <span class="app-platform">Android 6.0+</span>
+                <div class="app-footer-actions">
+                  <a href="apps/roof-pitch-calculator/index.html" class="btn btn-orange">App Details</a>
+                  <a href="apps/roof-pitch-calculator/privacy.html" class="btn btn-secondary">Privacy</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- App 2: Auto Clicker -->
           <div class="app-card">
             <img src="assets/banner-autoclicker.jpg" alt="Auto Clicker Banner" class="app-banner">
             <div class="app-content">
@@ -213,20 +264,23 @@
                 <li>Fully compliant with Google Play Accessibility Service API</li>
               </ul>
               <div class="app-footer">
-                <span style="font-size: 0.85rem; color: var(--text-muted);">Android 7.0+</span>
-                <a href="policies/google-play.html" class="btn btn-secondary" style="padding: 6px 14px; font-size: 0.85rem;">Privacy Policy</a>
+                <span class="app-platform">Android 7.0+</span>
+                <div class="app-footer-actions">
+                  <a href="apps/auto-clicker/index.html" class="btn btn-primary">App Details</a>
+                  <a href="apps/auto-clicker/privacy.html" class="btn btn-secondary">Privacy</a>
+                </div>
               </div>
             </div>
           </div>
 
-          <!-- App 2: Edge Lighting -->
+          <!-- App 3: Edge Lighting -->
           <div class="app-card">
             <img src="assets/banner-edgelighting.jpg" alt="Edge Lighting Banner" class="app-banner">
             <div class="app-content">
               <div class="app-header">
                 <img src="assets/icon-edgelighting.png" alt="Edge Lighting Icon" class="app-icon">
                 <div class="app-title-area">
-                  <h3>Edge Lighting & Wallpaper</h3>
+                  <h3>Edge Lighting &amp; Wallpaper</h3>
                   <span class="app-badge">Screen Personalization</span>
                 </div>
               </div>
@@ -240,11 +294,18 @@
                 <li>Highly optimized architecture to preserve battery life</li>
               </ul>
               <div class="app-footer">
-                <span style="font-size: 0.85rem; color: var(--text-muted);">All Android Versions</span>
-                <a href="policies/google-play.html" class="btn btn-secondary" style="padding: 6px 14px; font-size: 0.85rem;">Privacy Policy</a>
+                <span class="app-platform">Android OS</span>
+                <div class="app-footer-actions">
+                  <a href="apps/edge-lighting/index.html" class="btn btn-primary">App Details</a>
+                  <a href="apps/edge-lighting/privacy.html" class="btn btn-secondary">Privacy</a>
+                </div>
               </div>
             </div>
           </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 36px;">
+          <a href="apps/index.html" class="btn btn-secondary">Browse All Apps Directory →</a>
         </div>
       </div>
     </section>
@@ -306,12 +367,12 @@
         </div>
 
         <div class="footer-col">
-          <h5>Quick Navigation</h5>
+          <h5>Android Apps</h5>
           <ul class="footer-links">
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#services">Our Ecosystem</a></li>
-            <li><a href="#apps">Featured Apps</a></li>
-            <li><a href="mailto:neilstudio.feedback@gmail.com">Direct Support</a></li>
+            <li><a href="apps/index.html">All Apps Catalog</a></li>
+            <li><a href="apps/roof-pitch-calculator/index.html">Roof Pitch &amp; Rafter Calc</a></li>
+            <li><a href="apps/auto-clicker/index.html">Auto Clicker</a></li>
+            <li><a href="apps/edge-lighting/index.html">Edge Lighting &amp; Wallpaper</a></li>
           </ul>
         </div>
 

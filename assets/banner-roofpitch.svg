@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500" width="1024" height="500">
+  <defs>
+    <pattern id="bpGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="65%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#111c33"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1024" height="500" fill="url(#heroBg)"/>
+  <rect width="1024" height="500" fill="url(#bpGrid)" opacity="0.65"/>
+  <rect width="1024" height="500" fill="url(#glow)"/>
+
+  <!-- Generous >=18% top/bottom safe padding so card crop (160px) never clips content -->
+  <g transform="translate(76, 118)">
+    <rect x="0" y="0" width="224" height="30" rx="15" fill="#f97316" fill-opacity="0.16" stroke="#f97316" stroke-opacity="0.5"/>
+    <text x="16" y="20" fill="#fb923c" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8">OFFLINE ROOF CALCULATOR</text>
+
+    <text x="0" y="80" fill="#f8fafc" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="44" font-weight="800">Roof Pitch &amp;</text>
+    <text x="0" y="130" fill="#38bdf8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="44" font-weight="800">Rafter Calculator</text>
+
+    <text x="0" y="172" fill="#94a3b8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="19">2D Blueprints • Plumb &amp; Seat Cuts • Shingles</text>
+
+    <g transform="translate(0, 200)">
+      <rect x="0" y="0" width="124" height="46" rx="9" fill="#1e293b" stroke="#334155"/>
+      <text x="14" y="17" fill="#94a3b8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="10" font-weight="700">PITCH</text>
+      <text x="14" y="37" fill="#38bdf8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="18" font-weight="800">6.00 : 12</text>
+
+      <rect x="136" y="0" width="120" height="46" rx="9" fill="#1e293b" stroke="#334155"/>
+      <text x="150" y="17" fill="#94a3b8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="10" font-weight="700">ANGLE</text>
+      <text x="150" y="37" fill="#f8fafc" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="18" font-weight="800">26.57°</text>
+
+      <rect x="268" y="0" width="136" height="46" rx="9" fill="#1e293b" stroke="#334155"/>
+      <text x="282" y="17" fill="#94a3b8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="10" font-weight="700">MULTIPLIER</text>
+      <text x="282" y="37" fill="#f97316" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="18" font-weight="800">×1.1180</text>
+    </g>
+  </g>
+
+  <!-- Centered 2D roof diagram with >=18% top/bottom margin -->
+  <g transform="translate(534, 102)">
+    <rect x="0" y="0" width="424" height="296" rx="18" fill="#0b1120" stroke="#334155" stroke-width="2"/>
+    <rect x="14" y="14" width="396" height="268" rx="10" fill="url(#bpGrid)" opacity="0.5"/>
+
+    <polygon points="62,216 212,102 362,216" fill="#38bdf8" fill-opacity="0.14"/>
+
+    <!-- Overhang tails -->
+    <line x1="36" y1="236" x2="62" y2="216" stroke="#f97316" stroke-width="6.5" stroke-linecap="round"/>
+    <line x1="362" y1="216" x2="388" y2="236" stroke="#f97316" stroke-width="6.5" stroke-linecap="round"/>
+
+    <!-- Rafter lines -->
+    <polyline points="62,216 212,102 362,216" fill="none" stroke="#38bdf8" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="62" y1="216" x2="362" y2="216" stroke="#e2e8f0" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Plumb line & square -->
+    <line x1="212" y1="106" x2="212" y2="216" stroke="#f97316" stroke-width="3" stroke-dasharray="7 5"/>
+    <polyline points="212,198 230,198 230,216" fill="none" stroke="#f97316" stroke-width="2.5"/>
+
+    <!-- Angle arc -->
+    <path d="M 114 216 A 52 52 0 0 0 102 184" fill="none" stroke="#f97316" stroke-width="3.5" stroke-linecap="round"/>
+
+    <rect x="44" y="114" width="128" height="28" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="108" y="133" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13.5" font-weight="700">Total: 13' 5"</text>
+
+    <rect x="224" y="152" width="96" height="28" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="272" y="171" text-anchor="middle" fill="#f97316" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13.5" font-weight="700">Rise: 5' 0"</text>
+
+    <rect x="114" y="182" width="56" height="24" rx="5" fill="#0f172a" stroke="#1e293b"/>
+    <text x="142" y="199" text-anchor="middle" fill="#f97316" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12.5" font-weight="700">26.6°</text>
+
+    <rect x="156" y="232" width="112" height="28" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="212" y="251" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13.5" font-weight="700">Span: 20' 0"</text>
+  </g>
+</svg>

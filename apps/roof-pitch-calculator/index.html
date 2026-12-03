@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roof Pitch &amp; Rafter Calculator — Roof Slope &amp; Pitch Multiplier App | Neil Studio</title>
+
+  <meta name="description" content="Fast offline roof pitch calculator and rafter length calculator for Android. Designed for calculating slope of a roof, figuring roof pitch, roof pitch multiplier, plumb &amp; seat cut angles, overhang, and shingle estimates in Imperial &amp; Metric.">
+  <meta name="keywords" content="roof pitch calculator, calculating slope of a roof, roof pitch slope calculator, roof slope calculator, figuring roof pitch, roof pitch multiplier, figuring out roof pitch, roof pitch estimator, calculate a roof pitch, calculate pitch on roof, rafter length calculator, plumb cut, seat cut">
+  <meta name="author" content="Neil Studio">
+  <link rel="canonical" href="https://neilstudio.click/apps/roof-pitch-calculator/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://neilstudio.click/apps/roof-pitch-calculator/">
+  <meta property="og:title" content="Roof Pitch &amp; Rafter Calculator — Roof Pitch Slope &amp; Multiplier App">
+  <meta property="og:description" content="Offline roof pitch slope calculator and roof pitch estimator with live 2D blueprints, pitch multiplier, plumb/seat cuts, and Metric/Imperial conversion.">
+  <meta property="og:image" content="https://neilstudio.click/assets/banner-roofpitch.svg">
+
+  <link rel="icon" type="image/png" href="../../assets/favicon.png">
+  <link rel="stylesheet" href="../../style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Roof Pitch & Rafter Calculator",
+    "alternateName": "Roof Pitch Slope Calculator & Rafter Estimator",
+    "operatingSystem": "Android 6.0+",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://neilstudio.click/apps/roof-pitch-calculator/",
+    "image": "https://neilstudio.click/assets/banner-roofpitch.svg",
+    "description": "Jobsite-ready offline roof pitch calculator, roof slope calculator, and rafter length calculator built for carpenters, framers, and roofers. Features live 2D Blueprint diagrams, roof pitch multiplier, overhang tails, plumb and seat cut angles, and shingle bundle estimates.",
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "price": "2.99",
+        "priceCurrency": "USD",
+        "description": "Optional one-time Remove Ads Lifetime upgrade"
+      }
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "Neil Studio",
+      "url": "https://neilstudio.click/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I calculate a roof pitch and rafter length in this app?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "When calculating slope of a roof or figuring roof pitch, enter either Rise & Run or total Span & Pitch. The roof pitch slope calculator immediately draws a live 2D blueprint and outputs X:12 pitch, slope degrees, grade percentage, rafter length, and the roof pitch multiplier."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a roof pitch multiplier and how does the roof pitch estimator use it?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A roof pitch multiplier is the factor sec(angle) = sqrt(1 + (Rise/Run)^2) used to convert flat horizontal area into sloped roof area. For example, a 6:12 roof pitch has a 1.1180 multiplier, helping roofers quickly estimate Roofing Squares and Shingle Bundles with 0%, 10%, or 15% waste."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I switch between Imperial (ft/in) and Metric (m/cm/mm) when figuring out roof pitch?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Whether you calculate pitch on roof trusses in the US using X:12 and 1/16 inch fractions, or work in Metric millimeters and degrees in Australia and the UK, one tap converts every input and measurement with zero rounding drift."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Roof Pitch & Rafter Calculator work offline without locking formulas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every formula, 2D diagram, plumb cut and seat cut angle, overhang tail calculation, material estimate, and SQLite job history works 100% offline for free. An optional one-time upgrade simply removes ads."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="app-theme-blueprint">
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../../index.html" class="nav-brand">
+        <img src="../../assets/logo.png" alt="Neil Studio Logo" class="nav-logo">
+        <span>Neil Studio</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="../../index.html" class="nav-link">Home</a></li>
+          <li><a href="../index.html" class="nav-link active">Apps</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#multiplier-chart" class="nav-link">Pitch Chart</a></li>
+          <li><a href="privacy.html" class="nav-link">Privacy Policy</a></li>
+          <li><a href="mailto:neilstudio.feedback@gmail.com" class="nav-cta">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="app-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html">Apps</a>
+          <span aria-hidden="true">/</span>
+          <span>Roof Pitch &amp; Rafter Calculator</span>
+        </nav>
+
+        <div class="app-hero-grid">
+          <div>
+            <div class="app-hero-title-row">
+              <img src="../../assets/icon-roofpitch.svg" alt="Roof Pitch &amp; Rafter Calculator App Icon" class="app-hero-icon">
+              <div>
+                <span class="badge-coming-soon">100% Offline • Roof Slope &amp; Rafter Estimator</span>
+                <h1 class="app-hero-title" style="margin-top: 8px;">Roof Pitch &amp; Rafter Calculator</h1>
+              </div>
+            </div>
+
+            <p class="app-hero-subtitle">
+              A fast, jobsite-ready <strong>roof pitch calculator</strong> and <strong>rafter length calculator</strong> built for carpenters, roofers, framers, and DIY builders. Built for <strong>calculating slope of a roof</strong> in seconds—whether you are working in US Imperial (<code>X:12</code> &amp; <code>ft/in</code>) or Metric (<code>m/cm/mm</code> &amp; degrees) in Australia and the UK, every number and live 2D Blueprint updates as you type.
+            </p>
+
+            <div class="app-hero-actions">
+              <!-- TODO: Update Google Play URL once published (https://play.google.com/store/apps/details?id=click.neilstudio.roofpitch) -->
+              <span class="btn btn-store-disabled" aria-disabled="true" title="Google Play link will be added upon release">
+                Coming Soon on Google Play
+              </span>
+              <a href="privacy.html" class="btn btn-orange">Privacy Policy</a>
+              <a href="#multiplier-chart" class="btn btn-secondary">Pitch Multiplier Chart</a>
+            </div>
+
+            <div class="app-meta-pills">
+              <span class="meta-pill">Package: click.neilstudio.roofpitch</span>
+              <span class="meta-pill">Imperial (ft/in 1/16") &amp; Metric (m/cm/mm)</span>
+              <span class="meta-pill">Dark &amp; Sunlight Modes</span>
+              <span class="meta-pill">No Login Required</span>
+            </div>
+          </div>
+
+          <div class="blueprint-preview-box">
+            <img src="../../assets/banner-roofpitch.svg" alt="Roof Pitch Slope Calculator 2D Blueprint Preview">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" style="background: rgba(18, 24, 38, 0.4);">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Core Capabilities</div>
+          <h2 class="section-title">All-in-One Roof Pitch Slope Calculator &amp; Roof Pitch Estimator</h2>
+          <p class="section-desc">
+            Zero clutter, under 1-second launch, and every carpentry calculation unlocked for free—no expensive subscriptions or locked formulas.
+          </p>
+        </div>
+
+        <div class="feature-list-grid">
+          <div class="card">
+            <div class="card-icon" style="color: #38bdf8; background: rgba(56, 189, 248, 0.12);">📐</div>
+            <h3 class="card-title">Live 2D Blueprint Diagram</h3>
+            <p class="card-desc">
+              Visualizes Gable and Single-Slope (Shed) roof cross-sections dynamically as you type, printing exact Rise, Span, Total Rafter, slope angle, and overhang tails right on the drawing.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon" style="color: #fb923c; background: rgba(249, 115, 22, 0.12);">🪚</div>
+            <h3 class="card-title">Plumb Cut &amp; Seat Cut Angles</h3>
+            <p class="card-desc">
+              Take numbers straight to your framing square or miter saw: automatically displays both <strong>Plumb Cut (&theta;)</strong> and <strong>Seat Cut (90° &minus; &theta;)</strong> on every roof calculation.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon" style="color: #38bdf8; background: rgba(56, 189, 248, 0.12);">✖️</div>
+            <h3 class="card-title">Instant Roof Pitch Multiplier</h3>
+            <p class="card-desc">
+              As a dedicated <strong>roof slope calculator</strong>, it outputs exact <code>X:12</code> pitch, degrees, grade percentage, and <strong>roof pitch multiplier</strong> (<code>&times;1.1180</code>) for quick area takeoffs.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon" style="color: #fb923c; background: rgba(249, 115, 22, 0.12);">🏠</div>
+            <h3 class="card-title">Overhang &amp; Total Rafter Length</h3>
+            <p class="card-desc">
+              Add horizontal eave overhang projection to automatically update Total Rafter cut length and full Gable or Shed roof area—ideal when <strong>figuring roof pitch</strong> on real framing jobs.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon" style="color: #38bdf8; background: rgba(56, 189, 248, 0.12);">📦</div>
+            <h3 class="card-title">Shingle &amp; Roofing Squares Estimator</h3>
+            <p class="card-desc">
+              Enter Roof Length to unlock Adjusted Area, Roofing Squares (100 sq ft), and Shingle Bundles with one-tap <strong>0%</strong>, <strong>10%</strong>, and <strong>15%</strong> waste selectors.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon" style="color: #fb923c; background: rgba(249, 115, 22, 0.12);">📏</div>
+            <h3 class="card-title">Zero-Drift Imperial &amp; Metric Toggle</h3>
+            <p class="card-desc">
+              Switch between <code>ft/in</code> (rounded to <strong>1/16"</strong>) and Metric (<code>m / cm / mm</code>) anytime without wiping inputs, plus offline SQLite history and 1-tap copy summary.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-to-calculate">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Field Guide</div>
+          <h2 class="section-title">How to Calculate a Roof Pitch &amp; Slope in Seconds</h2>
+          <p class="section-desc">
+            Whether you are <strong>figuring out roof pitch</strong> from attic rafters or designing new trusses from blueprints, follow two simple workflows.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <div class="card">
+            <div class="card-icon" style="color: #38bdf8; background: rgba(56, 189, 248, 0.12);">1</div>
+            <h3 class="card-title">Rise &amp; Run Mode</h3>
+            <p class="card-desc">
+              Measuring an existing roof? Use a level to measure vertical Rise over horizontal Run, then type both numbers. The app solves <code>X:12</code> pitch, angle, rafter length, and multiplier immediately.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon" style="color: #fb923c; background: rgba(249, 115, 22, 0.12);">2</div>
+            <h3 class="card-title">Span &amp; Pitch Mode</h3>
+            <p class="card-desc">
+              To <strong>calculate pitch on roof</strong> plans from scratch, pick Gable or Shed style, enter total building Span, and tap a preset pitch (<code>4:12</code>, <code>6:12</code>, <code>8:12</code>, or <code>30°</code>) to get exact Rise and Rafter cuts.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon" style="color: #38bdf8; background: rgba(56, 189, 248, 0.12);">3</div>
+            <h3 class="card-title">Add Length &amp; Overhang for Materials</h3>
+            <p class="card-desc">
+              Optional Roof Length and Overhang fields turn the tool into a full <strong>roof pitch estimator</strong>—giving total roof area, Roofing Squares, and shingle bundles adjusted for waste.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="multiplier-chart" style="background: rgba(18, 24, 38, 0.4);">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Engineering Reference</div>
+          <h2 class="section-title">Roof Pitch Multiplier, Slope Angle &amp; Saw Cut Chart</h2>
+          <p class="section-desc">
+            Standard formulas used inside the app: <code>Pitch = (Rise / Run) &times; 12</code>, <code>Rafter = &radic;(Rise&sup2; + Run&sup2;)</code>, and <code>Roof Area = Footprint &times; Multiplier</code>.
+          </p>
+        </div>
+
+        <div class="specs-grid">
+          <div class="spec-card">
+            <div class="spec-label">Roof Pitch (X:12)</div>
+            <div class="spec-value">(Rise / Run) × 12</div>
+          </div>
+          <div class="spec-card">
+            <div class="spec-label">Total Rafter w/ Overhang</div>
+            <div class="spec-value">&radic;(Rise² + Run²) + OH × sec(&theta;)</div>
+          </div>
+          <div class="spec-card">
+            <div class="spec-label">Plumb &amp; Seat Cut</div>
+            <div class="spec-value">&theta; = atan(Rise/Run), Seat = 90° &minus; &theta;</div>
+          </div>
+          <div class="spec-card">
+            <div class="spec-label">Roof Pitch Multiplier</div>
+            <div class="spec-value">sec(&theta;) = &radic;(1 + (Rise/Run)²)</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="pitch-table">
+            <thead>
+              <tr>
+                <th>Pitch Ratio</th>
+                <th>Slope / Plumb Cut</th>
+                <th>Seat Cut (90° &minus; &theta;)</th>
+                <th>Slope Grade (%)</th>
+                <th>Roof Pitch Multiplier</th>
+                <th>Common Roof Type</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="highlight">3 : 12</td>
+                <td>14.04°</td>
+                <td>75.96°</td>
+                <td>25.0%</td>
+                <td class="accent">&times;1.0308</td>
+                <td>Low-slope / Porch</td>
+              </tr>
+              <tr>
+                <td class="highlight">4 : 12</td>
+                <td>18.43°</td>
+                <td>71.57°</td>
+                <td>33.3%</td>
+                <td class="accent">&times;1.0541</td>
+                <td>Standard walkable gable</td>
+              </tr>
+              <tr>
+                <td class="highlight">5 : 12</td>
+                <td>22.62°</td>
+                <td>67.38°</td>
+                <td>41.7%</td>
+                <td class="accent">&times;1.0833</td>
+                <td>Moderate residential</td>
+              </tr>
+              <tr>
+                <td class="highlight">6 : 12</td>
+                <td>26.57°</td>
+                <td>63.43°</td>
+                <td>50.0%</td>
+                <td class="accent">&times;1.1180</td>
+                <td>Classic residential gable</td>
+              </tr>
+              <tr>
+                <td class="highlight">8 : 12</td>
+                <td>33.69°</td>
+                <td>56.31°</td>
+                <td>66.7%</td>
+                <td class="accent">&times;1.2019</td>
+                <td>Steep snow-shedding roof</td>
+              </tr>
+              <tr>
+                <td class="highlight">10 : 12</td>
+                <td>39.81°</td>
+                <td>50.19°</td>
+                <td>83.3%</td>
+                <td class="accent">&times;1.3017</td>
+                <td>Architectural steep roof</td>
+              </tr>
+              <tr>
+                <td class="highlight">12 : 12</td>
+                <td>45.00°</td>
+                <td>45.00°</td>
+                <td>100.0%</td>
+                <td class="accent">&times;1.4142</td>
+                <td>True 45° pitch roof</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Frequently Asked Questions</div>
+          <h2 class="section-title">Roof Pitch &amp; Rafter Calculation FAQ</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>How do I calculate a roof pitch and rafter length on Android?</h3>
+            <p>Open the <strong>roof pitch calculator</strong>, choose <strong>Rise &amp; Run</strong> or <strong>Span &amp; Pitch</strong>, and type your measurements. The app instantly calculates <code>X:12</code> pitch, degrees, grade %, total rafter length, and draws a live 2D diagram.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How does the roof pitch multiplier work for ordering shingles?</h3>
+            <p>Multiply your horizontal footprint area by the <strong>roof pitch multiplier</strong> (for example <code>1.1180</code> on a 6:12 roof) to find true sloped roof area. Or simply enter Roof Length in the app and let the built-in <strong>roof pitch estimator</strong> compute Roofing Squares and Shingle Bundles automatically.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Are any formulas locked behind a paid subscription?</h3>
+            <p>No. Every formula, Roof Style (Gable &amp; Shed), Cut Angle card, Overhang, and Material Estimate feature is 100% free and offline. An optional one-time upgrade only removes ads.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Where can I read the app Privacy Policy?</h3>
+            <p>Read the dedicated <a href="privacy.html">Roof Pitch &amp; Rafter Calculator Privacy Policy</a> or contact <a href="mailto:neilstudio.feedback@gmail.com">neilstudio.feedback@gmail.com</a> anytime.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h4>Neil Studio</h4>
+          <p>Lightweight, offline-first Android micro-utilities engineered for accuracy, clarity, and user privacy.</p>
+        </div>
+        <div class="footer-col">
+          <h5>This App</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#multiplier-chart">Pitch Multiplier Chart</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Neil Studio</h5>
+          <ul class="footer-links">
+            <li><a href="../index.html">All Apps</a></li>
+            <li><a href="../../policies/index.html">Legal &amp; Privacy Hub</a></li>
+            <li><a href="mailto:neilstudio.feedback@gmail.com">Support Email</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 Neil Studio (<a href="https://neilstudio.click/">neilstudio.click</a>). All rights reserved.</div>
+        <div>Support: <a href="mailto:neilstudio.feedback@gmail.com">neilstudio.feedback@gmail.com</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    if (navToggle && navMenu) {
+      navToggle.addEventListener('click', () => navMenu.classList.toggle('is-active'));
+      navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => navMenu.classList.remove('is-active'));
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Edge Lighting &amp; Wallpaper | Neil Studio</title>
+
+  <meta name="description" content="Official Privacy Policy for Edge Lighting Effects &amp; Video Live Wallpaper by Neil Studio, covering display overlay permissions, local media settings, and Google AdMob.">
+  <link rel="canonical" href="https://neilstudio.click/apps/edge-lighting/privacy.html">
+
+  <link rel="icon" type="image/png" href="../../assets/favicon.png">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../../index.html" class="nav-brand">
+        <img src="../../assets/logo.png" alt="Neil Studio Logo" class="nav-logo">
+        <span>Neil Studio</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="../../index.html" class="nav-link">Home</a></li>
+          <li><a href="../index.html" class="nav-link">Apps</a></li>
+          <li><a href="index.html" class="nav-link">App Page</a></li>
+          <li><a href="privacy.html" class="nav-link active">Privacy Policy</a></li>
+          <li><a href="mailto:neilstudio.feedback@gmail.com" class="nav-cta">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="policy-wrapper">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../index.html">Apps</a>
+        <span aria-hidden="true">/</span>
+        <a href="index.html">Edge Lighting &amp; Wallpaper</a>
+        <span aria-hidden="true">/</span>
+        <span>Privacy Policy</span>
+      </nav>
+
+      <div class="policy-header">
+        <div class="hero-badge">Application Privacy Policy</div>
+        <h1 class="hero-title" style="font-size: clamp(1.8rem, 3.5vw, 2.5rem); margin-bottom: 12px; text-align: left;">
+          Privacy Policy — Edge Lighting Effects &amp; Video Live Wallpaper
+        </h1>
+        <p style="color: var(--text-muted); font-size: 1rem;">
+          Applies to the Android personalization application <strong>Edge Lighting Effects &amp; Video Live Wallpaper</strong> published by Neil Studio.
+        </p>
+        <div class="policy-meta">
+          <span class="policy-tag">Effective Date: December 3, 2026</span>
+          <span>Package ID: <code>com.carot.edgelivebackground</code></span>
+          <span>Contact: <a href="mailto:neilstudio.feedback@gmail.com">neilstudio.feedback@gmail.com</a></span>
+        </div>
+      </div>
+
+      <div class="policy-content">
+        <div class="policy-alert">
+          <strong>Key Privacy Summary:</strong> Edge Lighting &amp; Wallpaper <strong>DOES NOT</strong> collect, upload, or sell personal photos, videos, notifications content, or personally identifiable information (PII). Custom wallpapers and glow colors stay strictly on your local device.
+        </div>
+
+        <h2>1. Android System Permissions</h2>
+        <ul>
+          <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used strictly graphically to render decorative animated perimeter LED lighting over screen borders during incoming calls or notifications. It does not inspect or capture underlying app content.</li>
+          <li><strong>Foreground Services &amp; Notifications:</strong> Ensures smooth edge animation playback as configured by the user.</li>
+          <li><strong>Local Media Selection:</strong> Videos selected for live wallpapers are read locally on-device and are never uploaded to any Neil Studio server.</li>
+        </ul>
+
+        <h2>2. Local Settings &amp; Data Deletion</h2>
+        <p>
+          All edge glow presets, border styles, and live wallpaper selections are stored locally on your device. Clearing app data or uninstalling removes all local configurations.
+        </p>
+
+        <h2>3. Third-Party Advertising (Google AdMob)</h2>
+        <p>
+          The app integrates <strong>Google AdMob</strong>, which may collect pseudonymous identifiers (Android Advertising ID / GAID), coarse IP location, and diagnostic metrics to display advertisements and prevent fraud. Users can reset or opt out of personalized advertising in Android <em>Settings &gt; Google &gt; Ads</em>.
+        </p>
+
+        <h2>4. Children's Privacy &amp; Contact</h2>
+        <p>
+          This application is designed for general audiences and is not directed to children under 13. For any inquiries, contact <a href="mailto:neilstudio.feedback@gmail.com">neilstudio.feedback@gmail.com</a> or review our <a href="../../policies/google-play.html">Google Play Applications Policy</a>.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>© 2026 Neil Studio (<a href="https://neilstudio.click/">neilstudio.click</a>). All rights reserved.</div>
+        <div>Legal Hub: <a href="../../policies/index.html">neilstudio.click/policies/</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    if (navToggle && navMenu) {
+      navToggle.addEventListener('click', () => navMenu.classList.toggle('is-active'));
+      navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => navMenu.classList.remove('is-active'));
+      });
+    }
+  </script>
+</body>
+</html>
