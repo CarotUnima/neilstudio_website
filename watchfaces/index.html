@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wear OS Watch Faces (WFF v2) | NeilStudio</title>
+
+  <meta name="description" content="Explore declarative Watch Face Format v2 watch faces for Wear OS smartwatches by NeilStudio. Pure OLED efficiency, zero ads, and zero tracking.">
+  <link rel="canonical" href="https://neilstudio.click/watchfaces/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://neilstudio.click/watchfaces/">
+  <meta property="og:title" content="Wear OS Watch Faces (WFF v2) | NeilStudio">
+  <meta property="og:description" content="Minimalist and festive Watch Face Format v2 designs for Wear OS 5+ smartwatches.">
+  <meta property="og:image" content="https://neilstudio.click/assets/icon-wf-holiday-festive.png">
+
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "NeilStudio Wear OS Watch Faces",
+    "url": "https://neilstudio.click/watchfaces/",
+    "description": "Catalog of Watch Face Format v2 watch faces for Wear OS by Neil Studio.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Neil Studio",
+      "url": "https://neilstudio.click/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="nav-brand">
+        <img src="../assets/logo.png" alt="Neil Studio Logo" class="nav-logo">
+        <span>NeilStudio</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="../apps/index.html" class="nav-link">Apps</a></li>
+          <li><a href="index.html" class="nav-link active">Watch Faces</a></li>
+          <li><a href="../policies/index.html" class="nav-link">Policies</a></li>
+          <li><a href="mailto:neilstudio.feedback@gmail.com" class="nav-cta">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="studio-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Watch Faces</span>
+        </nav>
+
+        <h1 class="studio-title">Wear OS Watch Faces</h1>
+        <p class="studio-desc">
+          Built with Google's declarative Watch Face Format v2 (<code>hasCode="false"</code>) for low Ambient OPR, zero ads, and all-day battery life.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="apps-grid watchfaces-grid">
+          <!-- WATCHFACE_CARD:start:holiday-festive -->
+          <article class="product-card" style="--accent: #15803D;">
+            <div class="product-card-top">
+              <div class="product-ident">
+                <img src="../assets/icon-wf-holiday-festive.png" alt="Christmas &amp; Winter Watch Face Icon" class="app-icon app-icon-round">
+                <div>
+                  <h3 class="product-title">Christmas &amp; Winter Watch Face</h3>
+                  <div class="product-category">Wear OS Watch Face • $1.99</div>
+                </div>
+              </div>
+              <span class="status-badge status-review">In Review</span>
+            </div>
+            <p class="app-desc">8 Christmas, New Year &amp; Winter styles with 7 color themes, 5 presets, 4 complications, and 0.75%–1.51% Ambient OPR.</p>
+            <div class="spec-line">WFF v2 • $1.99 • Ambient OPR 1.51% • Wear OS 5+</div>
+            <div class="app-footer">
+              <a href="holiday-festive/index.html" class="text-link">Watch face details &rarr;</a>
+              <div class="app-footer-actions">
+                <a href="https://play.google.com/store/apps/details?id=click.neilstudio.wf.holiday&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlanding" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <!-- WATCHFACE_CARD:end:holiday-festive -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>&copy; 2026 Neil Studio (<a href="https://neilstudio.click/">neilstudio.click</a>).</div>
+        <div><a href="../policies/index.html">Legal Hub</a> &bull; <a href="mailto:neilstudio.feedback@gmail.com">neilstudio.feedback@gmail.com</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    if (navToggle && navMenu) {
+      navToggle.addEventListener('click', () => navMenu.classList.toggle('is-active'));
+      navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => navMenu.classList.remove('is-active'));
+      });
+    }
+  </script>
+</body>
+</html>
