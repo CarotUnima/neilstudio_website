@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Roof Pitch &amp; Rafter Calculator App Android — Pitch Finder, Angle Gauge &amp; Multiplier | Neil Studio</title>
+  <title>Roof Pitch &amp; Rafter Calculator — Free Web Tool &amp; Android Pitch Gauge | NeilStudio</title>
 
-  <meta name="description" content="Download Roof Pitch &amp; Rafter Calculator app for Android. Built-in roof pitch finder angle gauge (clinometer), live 2D blueprint, rafter length, plumb &amp; seat cut angles, and shingle estimator 100% offline.">
-  <meta name="keywords" content="roof pitch calculator app android, roof pitch finder, pitch gauge, roof angle finder, clinometer app android, rafter length calculator, roof pitch multiplier, shingle estimator">
+  <meta name="description" content="Calculate roof pitch (X:12), angle in degrees, slope %, and rafter length online, or measure roof slope directly with your phone&#x27;s tilt sensor 100% offline on Android.">
+  <meta name="keywords" content="roof pitch calculator, rafter length calculator, roof pitch finder, pitch gauge, roof angle finder, clinometer app android, roof pitch multiplier, shingle estimator">
   <meta name="author" content="Neil Studio">
   <link rel="canonical" href="https://neilstudio.click/apps/roof-pitch-calculator/" />
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://neilstudio.click/apps/roof-pitch-calculator/">
-  <meta property="og:title" content="Roof Pitch &amp; Rafter Calculator App Android — Pitch Finder, Angle Gauge &amp; Multiplier | Neil Studio">
-  <meta property="og:description" content="Download Roof Pitch &amp; Rafter Calculator app for Android. Built-in roof pitch finder angle gauge (clinometer), live 2D blueprint, rafter length, plumb &amp; seat cut angles, and shingle estimator 100% offline.">
+  <meta property="og:title" content="Roof Pitch &amp; Rafter Calculator — Free Web Tool &amp; Android Pitch Gauge | NeilStudio">
+  <meta property="og:description" content="Calculate roof pitch (X:12), angle in degrees, slope %, and rafter length online, or measure roof slope directly with your phone&#x27;s tilt sensor 100% offline on Android.">
   <meta property="og:image" content="https://neilstudio.click/assets/banner-roofpitch.svg">
 
   <link rel="icon" type="image/png" href="../../assets/favicon.png">
@@ -25,12 +25,12 @@
   "@type": "SoftwareApplication",
   "name": "Roof Pitch & Rafter Calculator",
   "alternateName": "Roof Pitch Finder, Angle Gauge & Rafter Calculator",
-  "operatingSystem": "Android 7.0+",
+  "operatingSystem": "ANDROID",
   "applicationCategory": "UtilitiesApplication",
   "url": "https://neilstudio.click/apps/roof-pitch-calculator/",
   "downloadUrl": "https://play.google.com/store/apps/details?id=click.neilstudio.roofpitch&referrer=utm_source%3Dweb%26utm_medium%3Dlanding",
   "image": "https://neilstudio.click/assets/banner-roofpitch.svg",
-  "description": "Download Roof Pitch & Rafter Calculator app for Android. Built-in roof pitch finder angle gauge (clinometer), live 2D blueprint, rafter length, plumb & seat cut angles, and shingle estimator 100% offline.",
+  "description": "Calculate roof pitch (X:12), angle in degrees, slope %, and rafter length online, or measure roof slope directly with your phone's tilt sensor 100% offline on Android.",
   "offers": [
     {
       "@type": "Offer",
@@ -48,7 +48,34 @@
     "@type": "Organization",
     "name": "Neil Studio",
     "url": "https://neilstudio.click/"
-  }
+  },
+  "softwareVersion": "v1.0.4"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://neilstudio.click/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Apps",
+      "item": "https://neilstudio.click/apps/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Roof Pitch & Rafter Calculator",
+      "item": "https://neilstudio.click/apps/roof-pitch-calculator/"
+    }
+  ]
 }
   </script>
   <script type="application/ld+json">
@@ -69,12 +96,12 @@
       "name": "Can I switch between Imperial (ft/in) and Metric (m/cm/mm)?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Tap the unit toggle anytime to convert between US Imperial (ft, in rounded to 1/16\", X:12 pitch) and Metric (mm, cm, m, degrees) with zero rounding drift."
+        "text": "Yes. Both the web calculator and Android app convert cleanly between Imperial (ft, in rounded to 1/16\") and Metric (mm, cm, m, degrees) with zero rounding drift."
       }
     },
     {
       "@type": "Question",
-      "name": "Does the app work offline and are formulas locked?",
+      "name": "Does the Android app work offline?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Every calculation, Pitch Gauge sensor mode, 2D diagram, cut angle, and SQLite job history works 100% offline for free. It is free to use with ads, or you can remove ads permanently with a single one-time upgrade."
@@ -92,17 +119,17 @@
 }
   </script>
 </head>
-<body class="app-theme-blueprint">
+<body style="--accent: #D97706; --accent-hover: #B45309;">
 
   <header class="navbar">
     <div class="container nav-container">
       <a href="../../index.html" class="nav-brand">
         <img src="../../assets/logo.png" alt="Neil Studio Logo" class="nav-logo">
-        <span>Neil Studio</span>
+        <span>NeilStudio</span>
       </a>
 
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <line x1="3" y1="12" x2="21" y2="12"></line>
           <line x1="3" y1="6" x2="21" y2="6"></line>
           <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -113,18 +140,19 @@
         <ul class="nav-menu" id="navMenu">
           <li><a href="../../index.html" class="nav-link">Home</a></li>
           <li><a href="../index.html" class="nav-link active">Apps</a></li>
-          <li><a href="#video-demo" class="nav-link">Video Demo</a></li>
-          <li><a href="#how-to-guide" class="nav-link">How-To</a></li>
+          <li><a href="#tool" class="nav-link">Web Tool</a></li>
+          <li><a href="#video-demo" class="nav-link">Video</a></li>
           <li><a href="#screenshots" class="nav-link">Screenshots</a></li>
+          <li><a href="#guides" class="nav-link">Guides</a></li>
           <li><a href="#faq" class="nav-link">FAQ</a></li>
-          <li><a href="privacy.html" class="nav-link">Privacy Policy</a></li>
+          <li><a href="privacy.html" class="nav-link">Privacy</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- 1. HERO -->
+    <!-- HEADER -->
     <section class="app-hero">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
@@ -135,100 +163,324 @@
           <span>Roof Pitch &amp; Rafter Calculator</span>
         </nav>
 
-        <div class="app-hero-grid">
+        <div class="app-hero-title-row">
+          <img src="../../assets/icon-roofpitch.svg" alt="Roof Pitch &amp; Rafter Calculator App Icon" class="app-hero-icon">
           <div>
-            <div class="app-hero-title-row">
-              <img src="../../assets/icon-roofpitch.svg" alt="Roof Pitch &amp; Rafter Calculator App Icon" class="app-hero-icon">
-              <div>
-                <span class="badge-coming-soon">100% Offline • Pitch Gauge &amp; Rafter Calc</span>
-                <h1 class="app-hero-title" style="margin-top: 8px;">Roof Pitch &amp; Rafter Calculator</h1>
+            <span class="status-badge status-live">Live on Google Play</span>
+            <h1 class="app-hero-title" style="margin-top: 6px;">Roof Pitch &amp; Rafter Calculator</h1>
+          </div>
+        </div>
+
+        <p class="app-hero-subtitle">
+          Calculate roof pitch (X:12), angle, slope %, and rafter length right here, or use the Android app to measure slope with your phone&#x27;s tilt sensor 100% offline.
+        </p>
+
+        <div class="app-meta-pills">
+          <span class="meta-pill">v1.0.4</span>
+          <span class="meta-pill">Package: click.neilstudio.roofpitch</span>
+          <span class="meta-pill">Android 7.0+</span>
+          <span class="meta-pill">100% Offline • No Login</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WEB TOOL & CONVERSION CTA -->
+    <section class="tool-section" id="tool">
+      <div class="container">
+<div class="tool-panel" id="roofPitchTool">
+          <div>
+            <div class="tool-controls-head">
+              <span class="tool-label">Quick Roof Pitch &amp; Rafter Calculator</span>
+              <div class="unit-tabs" role="group" aria-label="Measurement unit">
+                <button type="button" class="unit-btn is-active" data-unit="ft">Imperial (ft)</button>
+                <button type="button" class="unit-btn" data-unit="in">Imperial (in)</button>
+                <button type="button" class="unit-btn" data-unit="m">Metric (m)</button>
+                <button type="button" class="unit-btn" data-unit="cm">Metric (cm)</button>
               </div>
             </div>
 
-            <p class="app-hero-subtitle">
-              Measure roof slope with your phone&#x27;s built-in pitch gauge and calculate rafter length, plumb &amp; seat cut angles, and shingle area in seconds — 100% offline with zero login.
-            </p>
-
-            <div class="app-hero-actions">
-              <a href="https://play.google.com/store/apps/details?id=click.neilstudio.roofpitch&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlanding" target="_blank" rel="noopener noreferrer" class="btn btn-orange">
-                Get it on Google Play &rarr;
-              </a>
-              <a href="privacy.html" class="btn btn-secondary">Privacy Policy</a>
+            <div class="calc-inputs">
+              <div class="input-group">
+                <label for="rpRise">Rise (Vertical Height)</label>
+                <div class="input-wrap">
+                  <input type="number" id="rpRise" value="6" min="0" step="any" inputmode="decimal" aria-label="Roof Rise">
+                  <span class="input-unit" id="rpRiseUnit">ft</span>
+                </div>
+              </div>
+              <div class="input-group">
+                <label for="rpRun">Run (Horizontal Span / 2)</label>
+                <div class="input-wrap">
+                  <input type="number" id="rpRun" value="12" min="0" step="any" inputmode="decimal" aria-label="Roof Run">
+                  <span class="input-unit" id="rpRunUnit">ft</span>
+                </div>
+              </div>
             </div>
 
-            <div class="app-meta-pills">
-              <span class="meta-pill">Package: click.neilstudio.roofpitch</span>
-              <span class="meta-pill">Built-in Sensor Pitch Gauge</span>
-              <span class="meta-pill">Imperial (ft/in) &amp; Metric (mm/m)</span>
-              <span class="meta-pill">100% Offline • No Login</span>
+            <div class="preset-row">
+              <span class="preset-label">Presets:</span>
+              <button type="button" class="preset-btn" data-rise="4" data-run="12">4:12</button>
+              <button type="button" class="preset-btn is-active" data-rise="6" data-run="12">6:12</button>
+              <button type="button" class="preset-btn" data-rise="8" data-run="12">8:12</button>
+              <button type="button" class="preset-btn" data-rise="12" data-run="12">12:12</button>
+            </div>
+
+            <div class="calc-results" aria-live="polite">
+              <div class="calc-metric is-primary">
+                <div class="calc-metric-label">Roof Pitch</div>
+                <div class="calc-value" id="rpOutPitch">6:12</div>
+                <div class="calc-sub" id="rpOutMult">Multiplier: 1.1180</div>
+              </div>
+              <div class="calc-metric is-primary">
+                <div class="calc-metric-label">Pitch Angle</div>
+                <div class="calc-value" id="rpOutAngle">26.57&deg;</div>
+                <div class="calc-sub" id="rpOutCut">Plumb / Seat: 26.6&deg; / 63.4&deg;</div>
+              </div>
+              <div class="calc-metric">
+                <div class="calc-metric-label">Roof Slope</div>
+                <div class="calc-value" id="rpOutSlope">50.0%</div>
+                <div class="calc-sub">Rise &divide; Run &times; 100</div>
+              </div>
+              <div class="calc-metric">
+                <div class="calc-metric-label">Rafter Length</div>
+                <div class="calc-value" id="rpOutRafter">13.42 ft</div>
+                <div class="calc-sub" id="rpOutRafterAlt">13&#39; 5&quot; (no overhang)</div>
+              </div>
+            </div>
+
+            <div class="formula-strip" id="rpFormulaLine">&radic;(6&sup2; + 12&sup2;) = 13.42 ft</div>
+          </div>
+
+          <div class="svg-diagram-box">
+            <svg viewBox="0 0 360 220" role="img" aria-label="Roof cross-section diagram showing Rise, Run, Rafter Length, and Pitch Angle">
+              <rect x="0" y="0" width="360" height="220" fill="#F8FAFC" rx="4"></rect>
+              <!-- Base ceiling joist / run -->
+              <line x1="36" y1="176" x2="264" y2="176" stroke="#0F172A" stroke-width="2"></line>
+              <!-- Vertical rise -->
+              <line id="svgRiseLine" x1="264" y1="176" x2="264" y2="80" stroke="#0F172A" stroke-width="2" stroke-dasharray="4 3"></line>
+              <!-- Right angle square -->
+              <polyline points="252,176 252,164 264,164" fill="none" stroke="#94A3B8" stroke-width="1.5"></polyline>
+              <!-- Rafter hypotenuse -->
+              <line id="svgRafterLine" x1="36" y1="176" x2="264" y2="80" stroke="#D97706" stroke-width="3.5" stroke-linecap="round"></line>
+              <!-- Angle arc -->
+              <path id="svgAngleArc" d="M 80 176 A 44 44 0 0 0 76.5 159.1" fill="none" stroke="#D97706" stroke-width="1.8"></path>
+              <!-- Nodes -->
+              <circle cx="36" cy="176" r="3.5" fill="#0F172A"></circle>
+              <circle cx="264" cy="176" r="3.5" fill="#0F172A"></circle>
+              <circle id="svgApexDot" cx="264" cy="80" r="3.5" fill="#D97706"></circle>
+              <!-- Labels -->
+              <text x="150" y="196" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#0F172A" id="svgRunLabel">Run: 12 ft</text>
+              <text x="272" y="132" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#0F172A" id="svgRiseLabel">Rise: 6 ft</text>
+              <text x="138" y="112" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#B45309" id="svgRafterLabel">Rafter: 13.42 ft</text>
+              <text x="90" y="166" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#0F172A" id="svgAngleLabel">26.6&deg;</text>
+            </svg>
+            <div class="svg-caption">
+              <span>Diagram: Right-triangle rafter geometry (common rafter, excl. overhang tail)</span>
+              <span>Live client-side calc</span>
             </div>
           </div>
+        </div>
 
-          <div class="blueprint-preview-box">
-            <img src="../../assets/banner-roofpitch.svg" alt="Roof Pitch &amp; Rafter Calculator 2D Blueprint Preview">
+        <script>
+          (function () {
+            const riseInput = document.getElementById('rpRise');
+            const runInput = document.getElementById('rpRun');
+            const riseUnitEl = document.getElementById('rpRiseUnit');
+            const runUnitEl = document.getElementById('rpRunUnit');
+            const outPitch = document.getElementById('rpOutPitch');
+            const outMult = document.getElementById('rpOutMult');
+            const outAngle = document.getElementById('rpOutAngle');
+            const outCut = document.getElementById('rpOutCut');
+            const outSlope = document.getElementById('rpOutSlope');
+            const outRafter = document.getElementById('rpOutRafter');
+            const outRafterAlt = document.getElementById('rpOutRafterAlt');
+            const formulaLine = document.getElementById('rpFormulaLine');
+
+            const svgRiseLine = document.getElementById('svgRiseLine');
+            const svgRafterLine = document.getElementById('svgRafterLine');
+            const svgAngleArc = document.getElementById('svgAngleArc');
+            const svgApexDot = document.getElementById('svgApexDot');
+            const svgRunLabel = document.getElementById('svgRunLabel');
+            const svgRiseLabel = document.getElementById('svgRiseLabel');
+            const svgRafterLabel = document.getElementById('svgRafterLabel');
+            const svgAngleLabel = document.getElementById('svgAngleLabel');
+
+            let currentUnit = 'ft';
+
+            function formatFeetInches(feetVal) {
+              const totalSixteenths = Math.round(feetVal * 12 * 16);
+              const wholeInches = Math.floor(totalSixteenths / 16);
+              const remSixteenths = totalSixteenths % 16;
+              const ft = Math.floor(wholeInches / 12);
+              const inches = wholeInches % 12;
+              let frac = '';
+              if (remSixteenths > 0) {
+                let n = remSixteenths;
+                let d = 16;
+                while (n % 2 === 0) { n /= 2; d /= 2; }
+                frac = ' ' + n + '/' + d;
+              }
+              return ft + "' " + inches + frac + '"';
+            }
+
+            function fmtNum(v) {
+              return Number.isInteger(v) ? String(v) : v.toFixed(2).replace(/\.?0+$/, '');
+            }
+
+            function updateCalc() {
+              const rise = parseFloat(riseInput.value);
+              const run = parseFloat(runInput.value);
+              if (!Number.isFinite(rise) || !Number.isFinite(run) || rise < 0 || run <= 0) {
+                outPitch.textContent = '—';
+                outMult.textContent = 'Multiplier: —';
+                outAngle.textContent = '—';
+                outCut.textContent = 'Plumb / Seat: —';
+                outSlope.textContent = '—';
+                outRafter.textContent = '—';
+                outRafterAlt.textContent = 'Enter Rise >= 0 and Run > 0';
+                formulaLine.textContent = 'Waiting for valid Rise and Run values';
+                return;
+              }
+
+              const ratio = rise / run;
+              const pitch12 = ratio * 12;
+              const angleDeg = Math.atan(ratio) * (180 / Math.PI);
+              const seatDeg = 90 - angleDeg;
+              const slopePct = ratio * 100;
+              const rafter = Math.hypot(rise, run);
+              const multiplier = Math.hypot(pitch12, 12) / 12;
+
+              outPitch.textContent = fmtNum(pitch12) + ':12';
+              outMult.textContent = 'Multiplier: ' + multiplier.toFixed(4);
+              outAngle.textContent = angleDeg.toFixed(2) + '°';
+              outCut.textContent = 'Plumb / Seat: ' + angleDeg.toFixed(1) + '° / ' + seatDeg.toFixed(1) + '°';
+              outSlope.textContent = slopePct.toFixed(1) + '%';
+              outRafter.textContent = rafter.toFixed(2) + ' ' + currentUnit;
+
+              if (currentUnit === 'ft') {
+                outRafterAlt.textContent = formatFeetInches(rafter) + ' (no overhang)';
+              } else if (currentUnit === 'in') {
+                outRafterAlt.textContent = formatFeetInches(rafter / 12) + ' (no overhang)';
+              } else if (currentUnit === 'm') {
+                outRafterAlt.textContent = (rafter * 100).toFixed(1) + ' cm (no overhang)';
+              } else {
+                outRafterAlt.textContent = (rafter / 100).toFixed(3) + ' m (no overhang)';
+              }
+
+              formulaLine.textContent =
+                '√(' + fmtNum(rise) + '² + ' + fmtNum(run) + '²) = ' + rafter.toFixed(2) + ' ' + currentUnit;
+
+              // Update SVG geometry inside safe viewBox bounds
+              const baseX = 36;
+              const apexX = 264;
+              const baseY = 176;
+              const runPx = apexX - baseX; // 228px
+              const rawHeightPx = ratio * runPx * 0.72;
+              const clampedHeightPx = Math.max(16, Math.min(144, rawHeightPx));
+              const apexY = baseY - clampedHeightPx;
+
+              svgRiseLine.setAttribute('y2', apexY.toFixed(1));
+              svgRafterLine.setAttribute('y2', apexY.toFixed(1));
+              svgApexDot.setAttribute('cy', apexY.toFixed(1));
+
+              const arcR = 44;
+              const svgRad = Math.atan2(clampedHeightPx, runPx);
+              const arcEndX = baseX + arcR * Math.cos(svgRad);
+              const arcEndY = baseY - arcR * Math.sin(svgRad);
+              svgAngleArc.setAttribute(
+                'd',
+                'M ' + (baseX + arcR) + ' ' + baseY + ' A ' + arcR + ' ' + arcR + ' 0 0 0 ' +
+                arcEndX.toFixed(1) + ' ' + arcEndY.toFixed(1)
+              );
+
+              svgRunLabel.textContent = 'Run: ' + fmtNum(run) + ' ' + currentUnit;
+              svgRiseLabel.textContent = 'Rise: ' + fmtNum(rise) + ' ' + currentUnit;
+              svgRiseLabel.setAttribute('y', ((baseY + apexY) / 2 + 4).toFixed(1));
+              svgRafterLabel.textContent = 'Rafter: ' + rafter.toFixed(2) + ' ' + currentUnit;
+              svgRafterLabel.setAttribute('y', Math.max(24, ((baseY + apexY) / 2 - 14)).toFixed(1));
+              svgAngleLabel.textContent = angleDeg.toFixed(1) + '°';
+            }
+
+            document.querySelectorAll('#roofPitchTool .unit-btn').forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                document.querySelectorAll('#roofPitchTool .unit-btn').forEach(function (b) {
+                  b.classList.remove('is-active');
+                });
+                btn.classList.add('is-active');
+                currentUnit = btn.getAttribute('data-unit') || 'ft';
+                riseUnitEl.textContent = currentUnit;
+                runUnitEl.textContent = currentUnit;
+                updateCalc();
+              });
+            });
+
+            document.querySelectorAll('#roofPitchTool .preset-btn').forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                document.querySelectorAll('#roofPitchTool .preset-btn').forEach(function (b) {
+                  b.classList.remove('is-active');
+                });
+                btn.classList.add('is-active');
+                riseInput.value = btn.getAttribute('data-rise') || '6';
+                runInput.value = btn.getAttribute('data-run') || '12';
+                updateCalc();
+              });
+            });
+
+            riseInput.addEventListener('input', updateCalc);
+            runInput.addEventListener('input', updateCalc);
+            updateCalc();
+          })();
+        </script>
+        <div class="cta-strip">
+          <div class="cta-strip-copy">
+            <strong>On the roof or framing without signal?</strong>
+            <span>Need to measure roof angle directly with your phone&#x27;s tilt sensor and calculate 100% offline on the job site? Get the free Android app.</span>
           </div>
+          <a href="https://play.google.com/store/apps/details?id=click.neilstudio.roofpitch&amp;referrer=utm_source%3Dneilstudio_web%26utm_medium%3Dweb_tool%26utm_campaign%3Droof_pitch" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+            Get Free Android App &rarr;
+          </a>
         </div>
       </div>
     </section>
 
-    <section class="section" id="video-demo" style="background: rgba(18, 24, 38, 0.4);">
+    <!-- FORMULAS & METHOD -->
+    <section class="section" id="formulas">
       <div class="container">
-        <div class="section-header">
-          <div class="section-tag">Video Walkthrough</div>
-          <h2 class="section-title">Roof Pitch Gauge &amp; Rafter Length Calculator Demo</h2>
-          <p class="section-desc">Measure roof slope in seconds with your phone sensor and calculate rafter cut lengths offline.</p>
+        <div class="section-header-stack">
+          <div class="section-tag">Reference Formulas</div>
+          <h2 class="section-title">How It Calculates</h2>
+          <p class="section-desc">Standard geometric equations used by both the quick web tool above and the offline Android engine.</p>
         </div>
-        <div class="video-embed-wrap">
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/VYfUDGhBHYA"
-            title="Roof Pitch Gauge &amp; Rafter Length Calculator Demo"
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen></iframe>
-        </div>
-      </div>
-    </section>
-    <!-- 3. HOW-TO GUIDE (LONG-TAIL KEYWORDS) -->
-    <section class="section" id="how-to-guide">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-tag">Step-by-Step Guide</div>
-          <h2 class="section-title">How to Measure Roof Pitch &amp; Calculate Rafters on Android</h2>
-          <p class="section-desc">From measuring an existing roof with your phone&#x27;s pitch gauge to cutting rafters and ordering shingles offline.</p>
-        </div>
-
-        <div class="cards-grid">
-          <div class="card">
-            <div class="card-icon" style="color: #38bdf8; background: rgba(56, 189, 248, 0.12);">1</div>
-            <h3 class="card-title">Measure Slope With Pitch Gauge</h3>
-            <p class="card-desc">Open Pitch Gauge and place your phone edge on a rafter or flat on the roof decking. Read live angle (°), X:12 pitch, and grade %, tap Hold/Lock on steep pitches, and send straight to the calculator.</p>
+        <div class="formula-grid">
+          <div class="formula-card">
+            <h3>Rafter Length (Pythagorean)</h3>
+            <div class="formula-box">Rafter = √(Rise² + Run²)</div>
+            <p class="formula-note">Computes straight-line common rafter length from wall plate to ridge centerline.</p>
           </div>
-          <div class="card">
-            <div class="card-icon" style="color: #fb923c; background: rgba(249, 115, 22, 0.12);">2</div>
-            <h3 class="card-title">Pick Rise &amp; Run or Span &amp; Pitch</h3>
-            <p class="card-desc">Type Rise and Run to solve pitch from scratch, or pick Gable / Shed style, enter total building Span, and tap quick presets (4:12, 6:12, 8:12, 30°) to compute exact rafter length.</p>
+          <div class="formula-card">
+            <h3>Roof Pitch (X:12)</h3>
+            <div class="formula-box">Pitch = (Rise ÷ Run) × 12</div>
+            <p class="formula-note">Expresses vertical rise per 12 units of horizontal run (e.g. 6:12).</p>
           </div>
-          <div class="card">
-            <div class="card-icon" style="color: #38bdf8; background: rgba(56, 189, 248, 0.12);">3</div>
-            <h3 class="card-title">Read Saw Cuts &amp; Overhang Tails</h3>
-            <p class="card-desc">Add horizontal eave overhang to update Total Rafter cut length automatically, and copy exact Plumb Cut and Seat Cut angles straight onto your framing square or miter saw.</p>
+          <div class="formula-card">
+            <h3>Angle &amp; Saw Cuts</h3>
+            <div class="formula-box">Plumb = arctan(Rise ÷ Run) | Seat = 90° - Plumb</div>
+            <p class="formula-note">Gives exact degrees for miter saws and framing squares.</p>
           </div>
-          <div class="card">
-            <div class="card-icon" style="color: #fb923c; background: rgba(249, 115, 22, 0.12);">4</div>
-            <h3 class="card-title">Estimate Roof Area &amp; Shingles</h3>
-            <p class="card-desc">Enter optional Roof Length to calculate sloped roof area using the exact roof pitch multiplier, plus Roofing Squares and Shingle Bundles with 0%, 10%, or 15% waste.</p>
+          <div class="formula-card">
+            <h3>Pitch Multiplier</h3>
+            <div class="formula-box">Multiplier = √(Pitch² + 12²) ÷ 12</div>
+            <p class="formula-note">Multiply horizontal run or flat roof area to get sloped rafter length or shingle area.</p>
           </div>
         </div>
       </div>
     </section>
-
-    <!-- 4. SCREENSHOTS -->
-    <section class="section" id="screenshots" style="background: rgba(18, 24, 38, 0.4);">
+    <!-- SCREENSHOTS -->
+    <section class="section section-subtle" id="screenshots">
       <div class="container">
-        <div class="section-header">
-          <div class="section-tag">App Interface</div>
-          <h2 class="section-title">Jobsite Blueprint UI &amp; Sensor Pitch Gauge</h2>
-          <p class="section-desc">High-contrast Dark Blueprint and outdoor Sunlight Light Mode built to stay readable on any roof.</p>
+        <div class="section-header-stack">
+          <div class="section-tag">Android App UI</div>
+          <h2 class="section-title">Android App Screenshots (v1.0.4)</h2>
+          <p class="section-desc">Live sensor Pitch Gauge, 2D Gable &amp; Shed blueprint, Imperial/Metric switch, and shingle estimator.</p>
         </div>
 
         <div class="screenshots-grid">
@@ -252,11 +504,100 @@
       </div>
     </section>
 
-    <!-- 5. SHORT FAQ + REPEATED GOOGLE PLAY CTA -->
-    <section class="section" id="faq">
+    <!-- VIDEO WALKTHROUGH -->
+    <section class="section" id="video-demo">
       <div class="container">
-        <div class="section-header">
-          <div class="section-tag">Frequently Asked Questions</div>
+        <div class="section-header-stack">
+          <div class="section-tag">Walkthrough</div>
+          <h2 class="section-title">Roof Pitch Gauge &amp; Rafter Length Calculator Demo</h2>
+          <p class="section-desc">Measure roof slope in seconds with your phone sensor and calculate rafter cut lengths offline.</p>
+        </div>
+        <div class="video-embed-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/VYfUDGhBHYA"
+            title="Roof Pitch Gauge &amp; Rafter Length Calculator Demo"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHANGELOG -->
+    <section class="section section-subtle" id="changelog">
+      <div class="container">
+        <div class="section-header-stack">
+          <div class="section-tag">Release History</div>
+          <h2 class="section-title">Changelog</h2>
+        </div>
+        <div class="changelog-list">
+          <div class="changelog-item">
+            <div class="changelog-head">
+              <span class="version-tag">v1.0.4</span>
+              <span class="changelog-date">2026-12-07</span>
+            </div>
+            <ul>
+              <li>Added real-time sensor Pitch Gauge (clinometer) with Hold/Lock, Zero calibration, and 1-tap send to calculator.</li>
+              <li>Enabled Android 16 (targetSdk 36) edge-to-edge display and SafeArea layout support.</li>
+              <li>Added Google Play In-App Review prompt after completed calculations.</li>
+            </ul>
+          </div>
+          <div class="changelog-item">
+            <div class="changelog-head">
+              <span class="version-tag">v1.0.3</span>
+              <span class="changelog-date">2026-12-04</span>
+            </div>
+            <ul>
+              <li>Added 2D Gable &amp; Shed roof blueprint with eave overhang tail visualization.</li>
+              <li>Added 0%, 10%, and 15% shingle bundle waste estimation and SQLite local job history.</li>
+            </ul>
+          </div>
+          <div class="changelog-item">
+            <div class="changelog-head">
+              <span class="version-tag">v1.0.0</span>
+              <span class="changelog-date">2026-12-01</span>
+            </div>
+            <ul>
+              <li>Initial release with Imperial (ft/in 1/16&quot;) and Metric (m/cm/mm) rafter length, plumb cut, and seat cut calculations.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOPIC SILO GUIDES -->
+    <section class="section" id="guides">
+      <div class="container">
+        <div class="section-header-stack">
+          <div class="section-tag">Field Reference</div>
+          <h2 class="section-title">Roofing Reference Guides &amp; Tables</h2>
+          <p class="section-desc">Printable conversion charts, framing formulas, and common residential roof pitch comparisons.</p>
+        </div>
+        <div class="guides-grid">
+          <a href="roof-pitch-to-degrees-chart.html" class="guide-card">
+            <h3>Roof Pitch to Degrees Chart (1/12 to 24/12)</h3>
+            <p>Full conversion chart from 1/12 to 24/12 with exact degrees, grade %, and rafter multipliers.</p>
+            <span>Read reference &rarr;</span>
+          </a>
+          <a href="rafter-length-formula.html" class="guide-card">
+            <h3>How to Calculate Rafter Length (Formula &amp; Examples)</h3>
+            <p>Pythagorean and multiplier formulas with worked Imperial and Metric framing examples plus overhang rules.</p>
+            <span>Read reference &rarr;</span>
+          </a>
+          <a href="common-roof-pitches.html" class="guide-card">
+            <h3>Common Roof Pitches (3/12, 4/12, 6/12, 8/12, 12/12)</h3>
+            <p>Comparison of 3/12 to 12/12 pitches for shingle, metal, and tile minimums plus walkability safety.</p>
+            <span>Read reference &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ & BOTTOM CTA -->
+    <section class="section section-subtle" id="faq">
+      <div class="container">
+        <div class="section-header-stack">
+          <div class="section-tag">FAQ</div>
           <h2 class="section-title">Roof Pitch &amp; Rafter Calculator FAQ</h2>
         </div>
 
@@ -267,10 +608,10 @@
           </div>
           <div class="faq-item">
             <h3>Can I switch between Imperial (ft/in) and Metric (m/cm/mm)?</h3>
-            <p>Yes. Tap the unit toggle anytime to convert between US Imperial (ft, in rounded to 1/16&quot;, X:12 pitch) and Metric (mm, cm, m, degrees) with zero rounding drift.</p>
+            <p>Yes. Both the web calculator and Android app convert cleanly between Imperial (ft, in rounded to 1/16&quot;) and Metric (mm, cm, m, degrees) with zero rounding drift.</p>
           </div>
           <div class="faq-item">
-            <h3>Does the app work offline and are formulas locked?</h3>
+            <h3>Does the Android app work offline?</h3>
             <p>Every calculation, Pitch Gauge sensor mode, 2D diagram, cut angle, and SQLite job history works 100% offline for free. It is free to use with ads, or you can remove ads permanently with a single one-time upgrade.</p>
           </div>
           <div class="faq-item">
@@ -279,12 +620,12 @@
           </div>
         </div>
 
-        <div class="bottom-cta-band">
-          <div>
-            <h3>Measure Roof Slope &amp; Calculate Rafters Offline</h3>
-            <p>Get Roof Pitch &amp; Rafter Calculator v1.0.4 on Google Play — fast launch, built-in pitch gauge, zero login.</p>
+        <div class="cta-strip" style="margin-top: 24px;">
+          <div class="cta-strip-copy">
+            <strong>Measure Roof Slope &amp; Calculate Rafters Offline</strong>
+            <span>Get Roof Pitch &amp; Rafter Calculator v1.0.4 on Google Play — built-in tilt sensor gauge, 2D blueprints, zero login.</span>
           </div>
-          <a href="https://play.google.com/store/apps/details?id=click.neilstudio.roofpitch&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlanding" target="_blank" rel="noopener noreferrer" class="btn btn-orange">
+          <a href="https://play.google.com/store/apps/details?id=click.neilstudio.roofpitch&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlanding" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
             Get it on Google Play &rarr;
           </a>
         </div>
@@ -296,30 +637,32 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <h4>Neil Studio</h4>
-          <p>Lightweight, offline-first Android micro-utilities engineered for accuracy, clarity, and user privacy.</p>
+          <h4>NeilStudio</h4>
+          <p>Offline-first Android utilities engineered for clear calculations and zero data collection.</p>
         </div>
         <div class="footer-col">
           <h5>This App</h5>
           <ul class="footer-links">
             <li><a href="https://play.google.com/store/apps/details?id=click.neilstudio.roofpitch&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlanding" target="_blank" rel="noopener noreferrer">Google Play Store</a></li>
-            <li><a href="#how-to-guide">How-To Guide</a></li>
             <li><a href="#screenshots">Screenshots</a></li>
             <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="roof-pitch-to-degrees-chart.html">Roof Pitch to Degrees Chart (1/12 to 24/12)</a></li>
+            <li><a href="rafter-length-formula.html">How to Calculate Rafter Length (Formula &amp; Examples)</a></li>
+            <li><a href="common-roof-pitches.html">Common Roof Pitches (3/12, 4/12, 6/12, 8/12, 12/12)</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h5>Neil Studio</h5>
+          <h5>Directory</h5>
           <ul class="footer-links">
+            <li><a href="../../index.html">Home</a></li>
             <li><a href="../index.html">All Apps</a></li>
-            <li><a href="../../policies/index.html">Legal &amp; Privacy Hub</a></li>
             <li><a href="mailto:neilstudio.feedback@gmail.com">Support Email</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <div>&copy; 2026 Neil Studio (<a href="https://neilstudio.click/">neilstudio.click</a>). All rights reserved.</div>
-        <div><a href="privacy.html">Privacy Policy</a> &bull; Support: <a href="mailto:neilstudio.feedback@gmail.com">neilstudio.feedback@gmail.com</a></div>
+        <div>&copy; 2026 Neil Studio (<a href="https://neilstudio.click/">neilstudio.click</a>).</div>
+        <div><a href="privacy.html">Privacy Policy</a> &bull; <a href="mailto:neilstudio.feedback@gmail.com">neilstudio.feedback@gmail.com</a></div>
       </div>
     </div>
   </footer>
