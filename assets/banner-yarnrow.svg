@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500" width="1024" height="500">
+  <defs>
+    <pattern id="yrGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="yrBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14171C"/>
+      <stop offset="65%" stop-color="#0F1318"/>
+      <stop offset="100%" stop-color="#1B212A"/>
+    </linearGradient>
+    <radialGradient id="yrGlow" cx="72%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#14171C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1024" height="500" fill="url(#yrBg)"/>
+  <rect width="1024" height="500" fill="url(#yrGrid)" opacity="0.55"/>
+  <rect width="1024" height="500" fill="url(#yrGlow)"/>
+
+  <g transform="translate(76, 118)">
+    <rect x="0" y="0" width="268" height="30" rx="15" fill="#EA580C" fill-opacity="0.18" stroke="#EA580C" stroke-opacity="0.55"/>
+    <text x="16" y="20" fill="#FDBA74" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8">OFFLINE ROW &amp; CHART COUNTER</text>
+
+    <text x="0" y="80" fill="#FAF8F5" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="44" font-weight="800">YarnRow Crochet &amp;</text>
+    <text x="0" y="130" fill="#2DD4BF" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="44" font-weight="800">Knitting Row Counter</text>
+
+    <text x="0" y="172" fill="#94A3B8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="19">PDF &amp; Chart Markers • Gauge Resizer • Even Shaping</text>
+
+    <g transform="translate(0, 200)">
+      <rect x="0" y="0" width="124" height="46" rx="9" fill="#1E293B" stroke="#334155"/>
+      <text x="14" y="17" fill="#94A3B8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="10" font-weight="700">MAIN ROW</text>
+      <text x="14" y="37" fill="#EA580C" font-family="ui-monospace, monospace" font-size="18" font-weight="800">14 / 48</text>
+
+      <rect x="136" y="0" width="126" height="46" rx="9" fill="#1E293B" stroke="#334155"/>
+      <text x="150" y="17" fill="#94A3B8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="10" font-weight="700">MARKERS</text>
+      <text x="150" y="37" fill="#2DD4BF" font-family="ui-monospace, monospace" font-size="18" font-weight="800">H + V</text>
+
+      <rect x="274" y="0" width="136" height="46" rx="9" fill="#1E293B" stroke="#334155"/>
+      <text x="288" y="17" fill="#94A3B8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="10" font-weight="700">OFFLINE</text>
+      <text x="288" y="37" fill="#FAF8F5" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="18" font-weight="800">No Login</text>
+    </g>
+  </g>
+
+  <!-- Stylized pattern chart with persistent Row (H) and Column (V) markers -->
+  <g transform="translate(534, 102)">
+    <rect x="0" y="0" width="424" height="296" rx="18" fill="#0B1120" stroke="#334155" stroke-width="2"/>
+    <rect x="24" y="24" width="376" height="248" rx="10" fill="#FAF8F5"/>
+
+    <!-- Chart grid -->
+    <g stroke="#CBD5E1" stroke-width="1">
+      <line x1="72" y1="54" x2="352" y2="54"/>
+      <line x1="72" y1="86" x2="352" y2="86"/>
+      <line x1="72" y1="118" x2="352" y2="118"/>
+      <line x1="72" y1="150" x2="352" y2="150"/>
+      <line x1="72" y1="182" x2="352" y2="182"/>
+      <line x1="72" y1="214" x2="352" y2="214"/>
+      <line x1="72" y1="246" x2="352" y2="246"/>
+
+      <line x1="72" y1="54" x2="72" y2="246"/>
+      <line x1="112" y1="54" x2="112" y2="246"/>
+      <line x1="152" y1="54" x2="152" y2="246"/>
+      <line x1="192" y1="54" x2="192" y2="246"/>
+      <line x1="232" y1="54" x2="232" y2="246"/>
+      <line x1="272" y1="54" x2="272" y2="246"/>
+      <line x1="312" y1="54" x2="312" y2="246"/>
+      <line x1="352" y1="54" x2="352" y2="246"/>
+    </g>
+
+    <!-- Stitch symbols -->
+    <g fill="#334155" font-family="ui-monospace, monospace" font-size="14" font-weight="700" text-anchor="middle">
+      <text x="92" y="139">X</text><text x="132" y="139">O</text><text x="172" y="139">+</text><text x="212" y="139">X</text><text x="252" y="139">O</text><text x="292" y="139">+</text><text x="332" y="139">X</text>
+      <text x="92" y="171">O</text><text x="132" y="171">+</text><text x="172" y="171">X</text><text x="212" y="171">O</text><text x="252" y="171">+</text><text x="292" y="171">X</text><text x="332" y="171">O</text>
+    </g>
+
+    <!-- Persistent Horizontal (Row) Ruler -->
+    <rect x="28" y="118" width="368" height="32" rx="4" fill="#F59E0B" fill-opacity="0.34" stroke="#D97706" stroke-width="2"/>
+    <rect x="360" y="125" width="28" height="18" rx="9" fill="#D97706"/>
+    <text x="374" y="138" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="10" font-weight="800" text-anchor="middle">H</text>
+
+    <!-- Persistent Vertical (Column) Ruler -->
+    <rect x="192" y="28" width="40" height="240" rx="4" fill="#14B8A6" fill-opacity="0.28" stroke="#0F766E" stroke-width="2"/>
+    <rect x="198" y="34" width="28" height="18" rx="9" fill="#0F766E"/>
+    <text x="212" y="47" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="10" font-weight="800" text-anchor="middle">V</text>
+  </g>
+</svg>

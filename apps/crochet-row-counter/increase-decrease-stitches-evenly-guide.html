@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Increase &amp; Decrease Stitches Evenly Guide | NeilStudio</title>
+
+  <meta name="description" content="Distribute knitting and crochet increases or decreases symmetrically across any stitch count without clumping.">
+  <meta name="author" content="NeilStudio">
+  <link rel="canonical" href="https://neilstudio.click/apps/crochet-row-counter/increase-decrease-stitches-evenly-guide.html" />
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://neilstudio.click/apps/crochet-row-counter/increase-decrease-stitches-evenly-guide.html">
+  <meta property="og:title" content="Increase &amp; Decrease Stitches Evenly Guide | NeilStudio">
+  <meta property="og:description" content="Distribute knitting and crochet increases or decreases symmetrically across any stitch count without clumping.">
+  <meta property="og:image" content="https://neilstudio.click/assets/banner-yarnrow.svg">
+
+  <link rel="icon" type="image/png" href="../../assets/favicon.png">
+  <link rel="stylesheet" href="../../style.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Increase & Decrease Stitches Evenly Guide",
+  "description": "Distribute knitting and crochet increases or decreases symmetrically across any stitch count without clumping.",
+  "url": "https://neilstudio.click/apps/crochet-row-counter/increase-decrease-stitches-evenly-guide.html",
+  "dateModified": "2026-12-16",
+  "author": {
+    "@type": "Organization",
+    "name": "NeilStudio",
+    "url": "https://neilstudio.click/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "NeilStudio",
+    "url": "https://neilstudio.click/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://neilstudio.click/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Apps",
+      "item": "https://neilstudio.click/apps/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "YarnRow \u2014 Crochet & Knitting Row Counter",
+      "item": "https://neilstudio.click/apps/crochet-row-counter/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Increase & Decrease Stitches Evenly Guide",
+      "item": "https://neilstudio.click/apps/crochet-row-counter/increase-decrease-stitches-evenly-guide.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body style="--accent: #C2410C; --accent-hover: #9A3412;">
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../../index.html" class="nav-brand">
+        <img src="../../assets/logo.png" alt="NeilStudio Logo" class="nav-logo">
+        <span>NeilStudio</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">Calculator</a></li>
+          <li><a href="#related-guides" class="nav-link active">Guides</a></li>
+          <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=click.neilstudio.rowcounter&amp;referrer=utm_source%3Dneilstudio_web%26utm_medium%3Dseo_guide%26utm_campaign%3Dyarnrow_launch" target="_blank" rel="noopener noreferrer" class="nav-cta">Google Play</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="studio-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html">Apps</a>
+          <span aria-hidden="true">/</span>
+          <a href="index.html">YarnRow — Crochet &amp; Knitting Row Counter</a>
+          <span aria-hidden="true">/</span>
+          <span>Increase &amp; Decrease Stitches Evenly Guide</span>
+        </nav>
+
+        <h1 class="studio-title">Increase &amp; Decrease Stitches Evenly Guide</h1>
+        <p class="studio-desc">Symmetrical interval distribution formulas and worked Knitting (K/M1/K2tog) and Crochet (sc/inc/dec) shaping examples.</p>
+      </div>
+    </section>
+
+    <section class="article-wrap">
+      <div class="container">
+        <article class="article-body">
+<p>
+            Patterns frequently instruct knitters and crocheters to <em>&ldquo;increase 6 stitches evenly across the row&rdquo;</em> after ribbing before starting a sweater yoke or granny panel. Simply adding all increases at the start or end pulls the fabric sideways. Balanced interval math spreads every <code>M1</code>, <code>K2tog</code>, <code>inc</code>, or <code>dec</code> symmetrically across the row.
+          </p>
+
+          <h2>Step-by-Step Balanced Distribution Formula</h2>
+          <ul>
+            <li><strong>For Increases:</strong> You distribute <code>Current_Stitches</code> plain stitches across <code>(Delta + 1)</code> slots, placing one increase between each slot.</li>
+            <li><strong>For Decreases:</strong> Each decrease (<code>K2tog</code> or <code>dec</code>) consumes <code>2</code> existing stitches, so plain stitches equal <code>Current_Stitches &minus; (2 &times; Delta)</code> distributed across <code>(Delta + 1)</code> slots.</li>
+            <li><strong>Symmetric Remainder Rule:</strong> When <code>plain &divide; (Delta + 1)</code> leaves a remainder, extra plain stitches are placed symmetrically from both edges (or centered when odd) rather than bunched at one end.</li>
+          </ul>
+
+          <h2>Worked Examples (26 Stitches + 6)</h2>
+          <p>
+            Suppose you finish a <code>26-stitch</code> cuff and want to increase <code>6</code> stitches evenly to reach <code>32 sts</code> (<code>7</code> slots share <code>26</code> plain stitches: five slots take <code>4</code> plain stitches and both outer slots take <code>3</code>):
+          </p>
+          <ul>
+            <li><strong>Knitting Notation:</strong> <code>K3, M1, [K4, M1] &times; 5, K3</code></li>
+            <li><strong>Crochet Notation:</strong> <code>sc 3, inc, [sc 4, inc] &times; 5, sc 3</code></li>
+          </ul>
+          <p>
+            Notice how both ends start and finish cleanly with <code>3</code> plain stitches, placing the five <code>[4 plain + action]</code> repeats evenly through the middle.
+          </p>
+
+          <h2>Decrease Safety Check &amp; Companion Tools</h2>
+          <p>
+            Because every <code>K2tog</code> or <code>dec</code> uses 2 existing stitches, you can decrease at most <code>floor(Current_Stitches &divide; 2)</code> stitches in a single row. Try custom counts in the <a href="./#tool">YarnRow Inc / Dec Calculator</a> or match hook diameters first with the <a href="./crochet-hook-and-knitting-needle-size-chart.html">Needle Size Chart</a>.
+          </p>
+        </article>
+
+        <div class="cta-strip" style="margin-top: 28px;">
+          <div class="cta-strip-copy">
+            <strong>YarnRow — Crochet &amp; Knitting Row Counter (Android)</strong>
+            <span>Measure slope directly with your phone&#x27;s tilt sensor and run calculations 100% offline with YarnRow — Crochet &amp; Knitting Row Counter.</span>
+          </div>
+          <div class="app-footer-actions">
+            <a href="index.html" class="btn btn-secondary">Try Web Calculator</a>
+            <a href="https://play.google.com/store/apps/details?id=click.neilstudio.rowcounter&amp;referrer=utm_source%3Dneilstudio_web%26utm_medium%3Dseo_guide%26utm_campaign%3Dyarnrow_launch" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+              Get Free Android App &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-subtle" id="related-guides">
+      <div class="container">
+        <div class="section-header-stack">
+          <div class="section-tag">Topic Silo</div>
+          <h2 class="section-title">Related YarnRow — Crochet &amp; Knitting Row Counter Guides</h2>
+        </div>
+        <div class="guides-grid">
+          <a href="index.html" class="guide-card">
+            <h3>YarnRow — Crochet &amp; Knitting Row Counter &amp; Web Calculator</h3>
+            <p>Interactive rise/run calculator, SVG roof cross-section diagram, and free Android app.</p>
+            <span>Open calculator &rarr;</span>
+          </a>
+          <a href="crochet-hook-and-knitting-needle-size-chart.html" class="guide-card">
+            <h3>Crochet Hook &amp; Knitting Needle Size Chart</h3>
+            <p>Complete Metric (mm), US, old UK, and Japanese (JP 号数) conversion tables for crochet hooks and knitting needles.</p>
+            <span>Read guide &rarr;</span>
+          </a>
+          <a href="how-to-calculate-knitting-gauge-and-resize-pattern.html" class="guide-card">
+            <h3>How to Calculate Knitting Gauge &amp; Resize Patterns</h3>
+            <p>Learn the 10x10 cm and 4x4 in swatch resizing equations so substituted yarn or needle sizes still fit cleanly.</p>
+            <span>Read guide &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h4>NeilStudio</h4>
+          <p>Mobile technology and digital media studio building Android utilities, Wear OS watch faces, and cross-platform content.</p>
+        </div>
+        <div class="footer-col">
+          <h5>YarnRow — Crochet &amp; Knitting Row Counter</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Web Calculator &amp; App</a></li>
+            <li><a href="crochet-hook-and-knitting-needle-size-chart.html">Crochet Hook &amp; Knitting Needle Size Chart</a></li>
+            <li><a href="how-to-calculate-knitting-gauge-and-resize-pattern.html">How to Calculate Knitting Gauge &amp; Resize Patterns</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>App Links</h5>
+          <ul class="footer-links">
+            <li><a href="https://play.google.com/store/apps/details?id=click.neilstudio.rowcounter&amp;referrer=utm_source%3Dneilstudio_web%26utm_medium%3Dseo_guide%26utm_campaign%3Dyarnrow_launch" target="_blank" rel="noopener noreferrer">Google Play Store</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="../../index.html">NeilStudio Home</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 NeilStudio (<a href="https://neilstudio.click/">neilstudio.click</a>). All rights reserved.</div>
+        <div><a href="index.html">YarnRow — Crochet &amp; Knitting Row Counter</a> &bull; <a href="privacy.html">Privacy Policy</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    if (navToggle && navMenu) {
+      navToggle.addEventListener('click', () => navMenu.classList.toggle('is-active'));
+      navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => navMenu.classList.remove('is-active'));
+      });
+    }
+  </script>
+</body>
+</html>

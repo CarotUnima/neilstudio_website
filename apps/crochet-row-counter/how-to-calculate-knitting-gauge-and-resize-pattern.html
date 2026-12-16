@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knitting Gauge Calculation &amp; Pattern Resizer | NeilStudio</title>
+
+  <meta name="description" content="Step-by-step guide to measuring a knitting or crochet swatch and recalculating cast-on stitches and total rows accurately.">
+  <meta name="author" content="NeilStudio">
+  <link rel="canonical" href="https://neilstudio.click/apps/crochet-row-counter/how-to-calculate-knitting-gauge-and-resize-pattern.html" />
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://neilstudio.click/apps/crochet-row-counter/how-to-calculate-knitting-gauge-and-resize-pattern.html">
+  <meta property="og:title" content="Knitting Gauge Calculation &amp; Pattern Resizer | NeilStudio">
+  <meta property="og:description" content="Step-by-step guide to measuring a knitting or crochet swatch and recalculating cast-on stitches and total rows accurately.">
+  <meta property="og:image" content="https://neilstudio.click/assets/banner-yarnrow.svg">
+
+  <link rel="icon" type="image/png" href="../../assets/favicon.png">
+  <link rel="stylesheet" href="../../style.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "How to Calculate Knitting Gauge & Resize Patterns",
+  "description": "Step-by-step guide to measuring a knitting or crochet swatch and recalculating cast-on stitches and total rows accurately.",
+  "url": "https://neilstudio.click/apps/crochet-row-counter/how-to-calculate-knitting-gauge-and-resize-pattern.html",
+  "dateModified": "2026-12-16",
+  "author": {
+    "@type": "Organization",
+    "name": "NeilStudio",
+    "url": "https://neilstudio.click/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "NeilStudio",
+    "url": "https://neilstudio.click/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://neilstudio.click/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Apps",
+      "item": "https://neilstudio.click/apps/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "YarnRow \u2014 Crochet & Knitting Row Counter",
+      "item": "https://neilstudio.click/apps/crochet-row-counter/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "How to Calculate Knitting Gauge & Resize Patterns",
+      "item": "https://neilstudio.click/apps/crochet-row-counter/how-to-calculate-knitting-gauge-and-resize-pattern.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body style="--accent: #C2410C; --accent-hover: #9A3412;">
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../../index.html" class="nav-brand">
+        <img src="../../assets/logo.png" alt="NeilStudio Logo" class="nav-logo">
+        <span>NeilStudio</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">Calculator</a></li>
+          <li><a href="#related-guides" class="nav-link active">Guides</a></li>
+          <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=click.neilstudio.rowcounter&amp;referrer=utm_source%3Dneilstudio_web%26utm_medium%3Dseo_guide%26utm_campaign%3Dyarnrow_launch" target="_blank" rel="noopener noreferrer" class="nav-cta">Google Play</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="studio-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html">Apps</a>
+          <span aria-hidden="true">/</span>
+          <a href="index.html">YarnRow — Crochet &amp; Knitting Row Counter</a>
+          <span aria-hidden="true">/</span>
+          <span>How to Calculate Knitting Gauge &amp; Resize Patterns</span>
+        </nav>
+
+        <h1 class="studio-title">How to Calculate Knitting Gauge &amp; Resize Patterns</h1>
+        <p class="studio-desc">Learn the 10x10 cm and 4x4 in swatch resizing equations so substituted yarn or needle sizes still fit cleanly.</p>
+      </div>
+    </section>
+
+    <section class="article-wrap">
+      <div class="container">
+        <article class="article-body">
+<p>
+            When your test swatch has fewer or more stitches per <code>10&times;10 cm</code> (or <code>4&times;4 in</code>) than the pattern specifies, working the written stitch counts will produce a garment that is too large or too tight. Instead of tearing out the whole sweater, scale your stitch and row counts proportionally with the formula below or the <a href="./#tool">YarnRow Gauge Resizer</a>.
+          </p>
+
+          <h2>The Core Gauge Resizing Equations</h2>
+          <ul>
+            <li><strong>Stitch Multiplier:</strong> <code>Ratio_sts = Your_Swatch_Stitches &divide; Pattern_Swatch_Stitches</code></li>
+            <li><strong>New Cast-On Count:</strong> <code>New_Stitches = round(Pattern_Stitches &times; Ratio_sts)</code></li>
+            <li><strong>New Row Count:</strong> <code>New_Rows = round(Pattern_Rows &times; (Your_Swatch_Rows &divide; Pattern_Swatch_Rows))</code></li>
+          </ul>
+
+          <h2>Worked Example: Looser Tension on a Cardigan</h2>
+          <p>
+            Suppose a cardigan pattern expects <code>20 sts &times; 26 rows</code> over <code>10&times;10 cm</code> and instructs you to cast on <code>100 sts</code> for <code>120 rows</code>. Your blocked swatch measures <code>18 sts &times; 24 rows</code> per <code>10&times;10 cm</code>:
+          </p>
+          <ul>
+            <li><code>Stitch Ratio = 18 &divide; 20 = 0.900</code> &rarr; <code>New Cast-On = round(100 &times; 0.900) = 90 sts</code></li>
+            <li><code>Row Ratio = 24 &divide; 26 = 0.923</code> &rarr; <code>New Total Rows = round(120 &times; 0.923) = 111 rows</code></li>
+          </ul>
+
+          <h2>3 Practical Swatch Rules for Accurate Sizing</h2>
+          <ul>
+            <li><strong>Swatch larger than 10 cm (4 in):</strong> Cast on enough stitches for at least <code>14&times;14 cm</code> and measure the center <code>10&times;10 cm</code> so edge curl does not distort your stitch count.</li>
+            <li><strong>Wash and block first:</strong> Superwash wool, bamboo, and cotton frequently relax vertically after blocking, shifting your row ratio significantly.</li>
+            <li><strong>Adjust shaping rows smoothly:</strong> Once you recalculate stitch counts across cuffs, sleeves, or yokes, balance your transitions evenly using the <a href="./increase-decrease-stitches-evenly-guide.html">Even Increase &amp; Decrease Guide</a>.</li>
+          </ul>
+        </article>
+
+        <div class="cta-strip" style="margin-top: 28px;">
+          <div class="cta-strip-copy">
+            <strong>YarnRow — Crochet &amp; Knitting Row Counter (Android)</strong>
+            <span>Measure slope directly with your phone&#x27;s tilt sensor and run calculations 100% offline with YarnRow — Crochet &amp; Knitting Row Counter.</span>
+          </div>
+          <div class="app-footer-actions">
+            <a href="index.html" class="btn btn-secondary">Try Web Calculator</a>
+            <a href="https://play.google.com/store/apps/details?id=click.neilstudio.rowcounter&amp;referrer=utm_source%3Dneilstudio_web%26utm_medium%3Dseo_guide%26utm_campaign%3Dyarnrow_launch" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+              Get Free Android App &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-subtle" id="related-guides">
+      <div class="container">
+        <div class="section-header-stack">
+          <div class="section-tag">Topic Silo</div>
+          <h2 class="section-title">Related YarnRow — Crochet &amp; Knitting Row Counter Guides</h2>
+        </div>
+        <div class="guides-grid">
+          <a href="index.html" class="guide-card">
+            <h3>YarnRow — Crochet &amp; Knitting Row Counter &amp; Web Calculator</h3>
+            <p>Interactive rise/run calculator, SVG roof cross-section diagram, and free Android app.</p>
+            <span>Open calculator &rarr;</span>
+          </a>
+          <a href="crochet-hook-and-knitting-needle-size-chart.html" class="guide-card">
+            <h3>Crochet Hook &amp; Knitting Needle Size Chart</h3>
+            <p>Complete Metric (mm), US, old UK, and Japanese (JP 号数) conversion tables for crochet hooks and knitting needles.</p>
+            <span>Read guide &rarr;</span>
+          </a>
+          <a href="increase-decrease-stitches-evenly-guide.html" class="guide-card">
+            <h3>Increase &amp; Decrease Stitches Evenly Guide</h3>
+            <p>Symmetrical interval distribution formulas and worked Knitting (K/M1/K2tog) and Crochet (sc/inc/dec) shaping examples.</p>
+            <span>Read guide &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h4>NeilStudio</h4>
+          <p>Mobile technology and digital media studio building Android utilities, Wear OS watch faces, and cross-platform content.</p>
+        </div>
+        <div class="footer-col">
+          <h5>YarnRow — Crochet &amp; Knitting Row Counter</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Web Calculator &amp; App</a></li>
+            <li><a href="crochet-hook-and-knitting-needle-size-chart.html">Crochet Hook &amp; Knitting Needle Size Chart</a></li>
+            <li><a href="increase-decrease-stitches-evenly-guide.html">Increase &amp; Decrease Stitches Evenly Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>App Links</h5>
+          <ul class="footer-links">
+            <li><a href="https://play.google.com/store/apps/details?id=click.neilstudio.rowcounter&amp;referrer=utm_source%3Dneilstudio_web%26utm_medium%3Dseo_guide%26utm_campaign%3Dyarnrow_launch" target="_blank" rel="noopener noreferrer">Google Play Store</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="../../index.html">NeilStudio Home</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 NeilStudio (<a href="https://neilstudio.click/">neilstudio.click</a>). All rights reserved.</div>
+        <div><a href="index.html">YarnRow — Crochet &amp; Knitting Row Counter</a> &bull; <a href="privacy.html">Privacy Policy</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    if (navToggle && navMenu) {
+      navToggle.addEventListener('click', () => navMenu.classList.toggle('is-active'));
+      navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => navMenu.classList.remove('is-active'));
+      });
+    }
+  </script>
+</body>
+</html>
