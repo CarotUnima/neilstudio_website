@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YarnRow: Crochet &amp; Knitting Row &amp; Stitch Counter | NeilStudio</title>
+
+  <meta name="description" content="Calculate yarn yardage, knitting gauge &amp; balanced stitch increases online, or track amigurumi rounds, project timer &amp; PDF charts offline on Android. No subscription.">
+  <meta name="keywords" content="crochet row counter, knitting row counter, stitch counter, amigurumi row counter, knitting timer, project timer, crochet chart tracker, crochet counter, knitting counter, yarn yardage calculator, gauge calculator, increase decrease stitches evenly, crochet hook size chart, pdf pattern row marker">
+  <meta name="author" content="NeilStudio">
+  <link rel="canonical" href="https://neilstudio.click/apps/crochet-row-counter/" />
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://neilstudio.click/apps/crochet-row-counter/">
+  <meta property="og:title" content="YarnRow: Crochet &amp; Knitting Row &amp; Stitch Counter | NeilStudio">
+  <meta property="og:description" content="Calculate yarn yardage, knitting gauge &amp; balanced stitch increases online, or track amigurumi rounds, project timer &amp; PDF charts offline on Android. No subscription.">
+  <meta property="og:image" content="https://neilstudio.click/assets/banner-yarnrow.svg">
+
+  <link rel="icon" type="image/png" href="../../assets/favicon.png">
+  <link rel="stylesheet" href="../../style.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "YarnRow \u2014 Crochet & Knitting Row Counter",
+  "alternateName": "YarnRow",
+  "operatingSystem": "ANDROID",
+  "applicationCategory": "UtilitiesApplication",
+  "url": "https://neilstudio.click/apps/crochet-row-counter/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=click.neilstudio.rowcounter&referrer=utm_source%3Dweb%26utm_medium%3Dlanding",
+  "image": "https://neilstudio.click/assets/banner-yarnrow.svg",
+  "description": "Calculate yarn yardage, knitting gauge & balanced stitch increases online, or track amigurumi rounds, project timer & PDF charts offline on Android. No subscription.",
+  "offers": [
+    {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    {
+      "@type": "Offer",
+      "price": "3.99",
+      "priceCurrency": "USD",
+      "description": "Optional one-time Remove Ads Lifetime upgrade"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "NeilStudio",
+    "url": "https://neilstudio.click/"
+  },
+  "softwareVersion": "v1.0.0"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://neilstudio.click/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Apps",
+      "item": "https://neilstudio.click/apps/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "YarnRow \u2014 Crochet & Knitting Row Counter",
+      "item": "https://neilstudio.click/apps/crochet-row-counter/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does YarnRow require an account, login, or monthly subscription?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. YarnRow works 100% offline with zero login and zero subscription. Unlimited knitting, crochet, and amigurumi projects, PDF chart tracking, saved markers, stitch counters, project timer, craft calculators, and local backups are free to use with light, non-intrusive ads, or an optional one-time Remove Ads Lifetime purchase."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are horizontal and vertical chart markers saved when closing the app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Both Horizontal (Row) and Vertical (Column) marker positions, thickness, color, opacity, lock state, page number, zoom scale, and pan offset are saved privately on your device so they restore right where you left them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does YarnRow require Storage or Camera permissions to load PDF patterns?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Pattern PDFs and images are imported through Android's built-in system file picker and copied into private app storage \u2014 no storage, media, or camera permissions required."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I back up my projects if I switch phones?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open Settings -> Local Backup & Restore to export a lightweight JSON backup or a full ZIP archive containing all projects, parts, counters, notes, marker positions, and imported PDF/image pattern files."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body style="--accent: #C2410C; --accent-hover: #9A3412;">
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../../index.html" class="nav-brand">
+        <img src="../../assets/logo.png" alt="NeilStudio Logo" class="nav-logo">
+        <span>NeilStudio</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="../../index.html" class="nav-link">Home</a></li>
+          <li><a href="../index.html" class="nav-link active">Apps</a></li>
+          <li><a href="#tool" class="nav-link">Web Tool</a></li>
+          <li><a href="#screenshots" class="nav-link">Screenshots</a></li>
+          <li><a href="#guides" class="nav-link">Guides</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HEADER -->
+    <section class="app-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html">Apps</a>
+          <span aria-hidden="true">/</span>
+          <span>YarnRow — Crochet &amp; Knitting Row Counter</span>
+        </nav>
+
+        <div class="app-hero-title-row">
+          <img src="../../assets/icon-yarnrow.svg" alt="YarnRow — Crochet &amp; Knitting Row Counter App Icon" class="app-hero-icon">
+          <div>
+            <span class="status-badge status-review">In Review — Google Play</span>
+            <h1 class="app-hero-title" style="margin-top: 6px;">YarnRow — Crochet &amp; Knitting Row Counter</h1>
+          </div>
+        </div>
+
+        <p class="app-hero-subtitle">
+          100% offline crochet &amp; knitting row counter, stitch counter, and PDF chart tracker with amigurumi rounds, built-in project timer, saved row &amp; column markers, volume key counting, 4 craft tools, and local ZIP backup.
+        </p>
+
+        <div class="app-meta-pills">
+          <span class="meta-pill">v1.0.0</span>
+          <span class="meta-pill">Android 7.0+</span>
+          <span class="meta-pill">100% Offline</span>
+          <span class="meta-pill">No Login</span>
+          <span class="meta-pill">No Subscription</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WEB TOOL & CONVERSION CTA -->
+    <section class="tool-section" id="tool">
+      <div class="container">
+<div class="tool-panel" id="yarnRowTool">
+          <div>
+            <div class="tool-controls-head">
+              <span class="tool-label">YarnRow Craft Calculator</span>
+              <div class="unit-tabs" role="tablist" aria-label="Calculator mode">
+                <button type="button" class="unit-btn is-active" data-yr-tab="gauge" role="tab" aria-selected="true">Gauge Resizer</button>
+                <button type="button" class="unit-btn" data-yr-tab="shaping" role="tab" aria-selected="false">Inc / Dec</button>
+                <button type="button" class="unit-btn" data-yr-tab="yarn" role="tab" aria-selected="false">Yarn Yardage</button>
+                <button type="button" class="unit-btn" data-yr-tab="needles" role="tab" aria-selected="false">Needle Sizes</button>
+              </div>
+            </div>
+
+            <!-- TAB 1: GAUGE & STITCH RESIZER -->
+            <div id="yrPanelGauge">
+              <div class="preset-row" style="margin-top: 0; margin-bottom: 12px;">
+                <span class="preset-label">Swatch Unit:</span>
+                <button type="button" class="preset-btn is-active" data-yr-gunit="cm">10&times;10 cm (Metric)</button>
+                <button type="button" class="preset-btn" data-yr-gunit="in">4&times;4 in (Imperial)</button>
+              </div>
+
+              <div class="calc-inputs">
+                <div class="input-group">
+                  <label for="yrPatSts">Pattern Swatch Stitches</label>
+                  <div class="input-wrap">
+                    <input type="number" id="yrPatSts" value="20" min="1" step="any" inputmode="decimal">
+                    <span class="input-unit" id="yrUnitStsA">/ 10cm</span>
+                  </div>
+                </div>
+                <div class="input-group">
+                  <label for="yrPatRows">Pattern Swatch Rows</label>
+                  <div class="input-wrap">
+                    <input type="number" id="yrPatRows" value="26" min="1" step="any" inputmode="decimal">
+                    <span class="input-unit" id="yrUnitRowsA">/ 10cm</span>
+                  </div>
+                </div>
+                <div class="input-group">
+                  <label for="yrUserSts">Your Swatch Stitches</label>
+                  <div class="input-wrap">
+                    <input type="number" id="yrUserSts" value="18" min="1" step="any" inputmode="decimal">
+                    <span class="input-unit" id="yrUnitStsB">/ 10cm</span>
+                  </div>
+                </div>
+                <div class="input-group">
+                  <label for="yrUserRows">Your Swatch Rows</label>
+                  <div class="input-wrap">
+                    <input type="number" id="yrUserRows" value="24" min="1" step="any" inputmode="decimal">
+                    <span class="input-unit" id="yrUnitRowsB">/ 10cm</span>
+                  </div>
+                </div>
+                <div class="input-group">
+                  <label for="yrTargetSts">Pattern Cast-On Stitches</label>
+                  <div class="input-wrap">
+                    <input type="number" id="yrTargetSts" value="100" min="1" step="1" inputmode="numeric">
+                    <span class="input-unit">sts</span>
+                  </div>
+                </div>
+                <div class="input-group">
+                  <label for="yrTargetRows">Pattern Total Rows</label>
+                  <div class="input-wrap">
+                    <input type="number" id="yrTargetRows" value="120" min="1" step="1" inputmode="numeric">
+                    <span class="input-unit">rows</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="calc-results" aria-live="polite">
+                <div class="calc-metric is-primary">
+                  <div class="calc-metric-label">Cast On / Work</div>
+                  <div class="calc-value" id="yrOutGaugeSts">90 sts</div>
+                  <div class="calc-sub" id="yrOutGaugeStsRatio">Ratio: 0.900&times;</div>
+                </div>
+                <div class="calc-metric is-primary">
+                  <div class="calc-metric-label">Total Rows</div>
+                  <div class="calc-value" id="yrOutGaugeRows">111 rows</div>
+                  <div class="calc-sub" id="yrOutGaugeRowsRatio">Ratio: 0.923&times;</div>
+                </div>
+              </div>
+              <div class="formula-strip" id="yrGaugeFormula">round(100 &times; 18 / 20) = 90 sts &bull; round(120 &times; 24 / 26) = 111 rows</div>
+            </div>
+
+            <!-- TAB 2: EVEN INCREASE / DECREASE CALCULATOR -->
+            <div id="yrPanelShaping" style="display: none;">
+              <div class="preset-row" style="margin-top: 0; margin-bottom: 10px;">
+                <span class="preset-label">Action:</span>
+                <button type="button" class="preset-btn is-active" data-yr-smode="inc">Increase Evenly</button>
+                <button type="button" class="preset-btn" data-yr-smode="dec">Decrease Evenly</button>
+              </div>
+              <div class="preset-row" style="margin-top: 0; margin-bottom: 12px;">
+                <span class="preset-label">Notation:</span>
+                <button type="button" class="preset-btn is-active" data-yr-scraft="knit">Knitting (K, M1, K2tog)</button>
+                <button type="button" class="preset-btn" data-yr-scraft="crochet">Crochet (sc, inc, dec)</button>
+              </div>
+
+              <div class="calc-inputs">
+                <div class="input-group">
+                  <label for="yrCurrSts">Current Stitches</label>
+                  <div class="input-wrap">
+                    <input type="number" id="yrCurrSts" value="26" min="2" step="1" inputmode="numeric">
+                    <span class="input-unit">sts</span>
+                  </div>
+                </div>
+                <div class="input-group">
+                  <label for="yrDeltaSts" id="yrDeltaLabel">Stitches to Add</label>
+                  <div class="input-wrap">
+                    <input type="number" id="yrDeltaSts" value="6" min="1" step="1" inputmode="numeric">
+                    <span class="input-unit">sts</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="calc-results" aria-live="polite">
+                <div class="calc-metric is-primary" style="grid-column: span 2;">
+                  <div class="calc-metric-label" id="yrOutShapingSummary">Result: 26 &rarr; 32 sts</div>
+                  <div class="calc-value" id="yrOutShapingInstr" style="font-size: 1.05rem; line-height: 1.45;">K3, M1, [K4, M1] &times; 5, K3</div>
+                  <div class="calc-sub" id="yrOutShapingLegend">K = Knit &bull; M1 = Make 1 &bull; K2tog = Knit 2 together</div>
+                </div>
+              </div>
+              <div class="formula-strip" id="yrShapingFormula">Symmetrical remainder spread keeps stitch increases evenly balanced.</div>
+            </div>
+
+            <!-- TAB 3: YARN YARDAGE & SKEIN CALCULATOR -->
+            <div id="yrPanelYarn" style="display: none;">
+              <div class="preset-row" style="margin-top: 0; margin-bottom: 10px;">
+                <span class="preset-label">Method:</span>
+                <button type="button" class="preset-btn is-active" data-yr-ymode="pattern">By Pattern</button>
+                <button type="button" class="preset-btn" data-yr-ymode="area">By Project Size</button>
+              </div>
+              <div class="preset-row" style="margin-top: 0; margin-bottom: 12px;">
+                <span class="preset-label">Units:</span>
+                <button type="button" class="preset-btn is-active" data-yr-yunit="m">Meters (m / g)</button>
+                <button type="button" class="preset-btn" data-yr-yunit="yd">Yards (yd / oz)</button>
+              </div>
+
+              <div class="calc-inputs" id="yrYarnPatternInputs">
+                <div class="input-group">
+                  <label for="yrYarnPatLen">Pattern Needs</label>
+                  <div class="input-wrap">
+                    <input type="number" id="yrYarnPatLen" value="900" min="1" step="any" inputmode="decimal">
+                    <span class="input-unit" id="yrYarnUnitLenA">m</span>
+                  </div>
+                </div>
+                <div class="input-group">
+                  <label for="yrYarnScale">Size Scale</label>
+                  <div class="input-wrap">
+                    <input type="number" id="yrYarnScale" value="100" min="10" step="any" inputmode="decimal">
+                    <span class="input-unit">%</span>
+                  </div>
+                </div>
+              </div>
+
+              <div id="yrYarnAreaWrap" style="display: none;">
+                <div class="calc-inputs">
+                  <div class="input-group">
+                    <label for="yrYarnWidth">Width</label>
+                    <div class="input-wrap">
+                      <input type="number" id="yrYarnWidth" value="100" min="1" step="any" inputmode="decimal">
+                      <span class="input-unit" id="yrYarnDimA">cm</span>
+                    </div>
+                  </div>
+                  <div class="input-group">
+                    <label for="yrYarnHeight">Length</label>
+                    <div class="input-wrap">
+                      <input type="number" id="yrYarnHeight" value="150" min="1" step="any" inputmode="decimal">
+                      <span class="input-unit" id="yrYarnDimB">cm</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="preset-row" style="margin-top: 10px; margin-bottom: 10px;">
+                  <span class="preset-label">Craft:</span>
+                  <button type="button" class="preset-btn" data-yr-ycraft="knit">Knitting</button>
+                  <button type="button" class="preset-btn is-active" data-yr-ycraft="crochet">Crochet (+30%)</button>
+                </div>
+                <div class="preset-row" style="margin-top: 0; margin-bottom: 12px;">
+                  <span class="preset-label">Weight:</span>
+                  <button type="button" class="preset-btn" data-yr-yweight="fingering">Fingering</button>
+                  <button type="button" class="preset-btn is-active" data-yr-yweight="dk">DK</button>
+                  <button type="button" class="preset-btn" data-yr-yweight="worsted">Worsted</button>
+                  <button type="button" class="preset-btn" data-yr-yweight="bulky">Bulky</button>
+                </div>
+              </div>
+
+              <div class="calc-inputs" style="margin-top: 10px;">
+                <div class="input-group">
+                  <label for="yrSkeinLen">Per Skein</label>
+                  <div class="input-wrap">
+                    <input type="number" id="yrSkeinLen" value="200" min="1" step="any" inputmode="decimal">
+                    <span class="input-unit" id="yrYarnUnitLenB">m</span>
+                  </div>
+                </div>
+                <div class="input-group">
+                  <label for="yrSkeinWt">Skein Weight (opt)</label>
+                  <div class="input-wrap">
+                    <input type="number" id="yrSkeinWt" value="100" min="0" step="any" inputmode="decimal">
+                    <span class="input-unit" id="yrYarnUnitWt">g</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="preset-row" style="margin-top: 10px; margin-bottom: 12px;">
+                <span class="preset-label">Safety Buffer:</span>
+                <button type="button" class="preset-btn" data-yr-ybuf="0">0%</button>
+                <button type="button" class="preset-btn is-active" data-yr-ybuf="10">+10%</button>
+                <button type="button" class="preset-btn" data-yr-ybuf="15">+15%</button>
+              </div>
+
+              <div class="calc-results" aria-live="polite">
+                <div class="calc-metric is-primary">
+                  <div class="calc-metric-label">Skeins to Buy</div>
+                  <div class="calc-value" id="yrOutYarnSkeins">5 skeins</div>
+                  <div class="calc-sub" id="yrOutYarnWeight">Est. weight: 500 g</div>
+                </div>
+                <div class="calc-metric is-primary">
+                  <div class="calc-metric-label">Total Needed</div>
+                  <div class="calc-value" id="yrOutYarnLen" style="font-size: 1.05rem;">990 m &bull; 1083 yd</div>
+                  <div class="calc-sub" id="yrOutYarnSpare">Spare: +10 m</div>
+                </div>
+              </div>
+              <div class="formula-strip" id="yrYarnFormula">ceil((900 &times; 1.00 &times; 1.10) / 200) = 5 skeins</div>
+            </div>
+
+            <!-- TAB 4: HOOK & NEEDLE SIZE CONVERTER -->
+            <div id="yrPanelNeedles" style="display: none;">
+              <div class="preset-row" style="margin-top: 0; margin-bottom: 10px;">
+                <span class="preset-label">Category:</span>
+                <button type="button" class="preset-btn is-active" data-yr-ncat="crochet">Crochet Hooks</button>
+                <button type="button" class="preset-btn" data-yr-ncat="knitting">Knitting Needles</button>
+              </div>
+              <div class="input-group" style="margin-bottom: 10px;">
+                <label for="yrNeedleSearch">Search mm, US, UK, or JP size</label>
+                <div class="input-wrap">
+                  <input type="search" id="yrNeedleSearch" placeholder="e.g. 4.0, G-6, 7/0, 8..." style="text-align: left; width: 100%;">
+                </div>
+              </div>
+              <div class="table-wrap" style="max-height: 280px; overflow-y: auto; margin-top: 8px;">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Metric</th>
+                      <th>US</th>
+                      <th>UK</th>
+                      <th>JP 号数</th>
+                    </tr>
+                  </thead>
+                  <tbody id="yrNeedleTbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="svg-diagram-box">
+            <svg id="yrSvg" viewBox="0 0 360 230" role="img" aria-label="Visual craft sizing diagram">
+              <rect x="0" y="0" width="360" height="230" fill="#F8FAFC" rx="4"></rect>
+              <g id="yrSvgDynamic"></g>
+            </svg>
+            <div class="svg-caption">
+              <span id="yrSvgCaptionLeft">Diagram: Pattern swatch vs your test swatch proportion</span>
+              <span>Live client-side calc</span>
+            </div>
+          </div>
+        </div>
+
+        <script>
+          (function () {
+            var CROCHET_HOOKS = [
+              ['2.0 mm', '—', '14', '2/0号'],
+              ['2.25 mm', 'B-1', '13', '3/0号 (2.3mm)'],
+              ['2.5 mm', '—', '12', '4/0号'],
+              ['2.75 mm', 'C-2', '12', '—'],
+              ['3.0 mm', '—', '11', '5/0号'],
+              ['3.25 mm', 'D-3', '10', '—'],
+              ['3.5 mm', 'E-4', '9', '6/0号'],
+              ['3.75 mm', 'F-5', '—', '—'],
+              ['4.0 mm', 'G-6', '8', '7/0号'],
+              ['4.5 mm', '7', '7', '7.5/0号'],
+              ['5.0 mm', 'H-8', '6', '8/0号'],
+              ['5.5 mm', 'I-9', '5', '9/0号'],
+              ['6.0 mm', 'J-10', '4', '10/0号'],
+              ['6.5 mm', 'K-10.5', '3', '—'],
+              ['7.0 mm', '—', '2', '7mmジャンボ'],
+              ['8.0 mm', 'L-11', '0', '8mmジャンボ'],
+              ['9.0 mm', 'M/N-13', '00', '9mmジャンボ'],
+              ['10.0 mm', 'N/P-15', '000', '10mmジャンボ'],
+              ['12.0 mm', 'P/Q', '—', '12mmジャンボ'],
+              ['15.0 mm', 'Q', '—', '15mmジャンボ']
+            ];
+            var KNITTING_NEEDLES = [
+              ['2.0 mm', '0', '14', '0号 (2.1mm)'],
+              ['2.25 mm', '1', '13', '—'],
+              ['2.4 mm', '1.5 (2.5mm)', '—', '1号'],
+              ['2.75 mm', '2', '12', '2号 (2.7mm)'],
+              ['3.0 mm', '2.5', '11', '3号'],
+              ['3.25 mm', '3', '10', '4号 (3.3mm)'],
+              ['3.5 mm', '4', '—', '5号 (3.6mm)'],
+              ['3.75 mm', '5', '9', '—'],
+              ['4.0 mm', '6', '8', '6号 (3.9mm)'],
+              ['4.2 mm', '—', '—', '7号'],
+              ['4.5 mm', '7', '7', '8号'],
+              ['5.0 mm', '8', '6', '10号 (5.1mm)'],
+              ['5.5 mm', '9', '5', '11号 (5.4mm)'],
+              ['6.0 mm', '10', '4', '13号'],
+              ['6.5 mm', '10.5', '3', '15号 (6.6mm)'],
+              ['7.0 mm', '—', '2', '7mmジャンボ'],
+              ['8.0 mm', '11', '0', '8mmジャンボ'],
+              ['9.0 mm', '13', '00', '9mmジャンボ'],
+              ['10.0 mm', '15', '000', '10mmジャンボ'],
+              ['12.0 mm', '17', '—', '12mmジャンボ'],
+              ['15.0 mm', '19', '—', '15mmジャンボ']
+            ];
+
+            var activeTab = 'gauge';
+            var gaugeUnit = 'cm';
+            var shapingMode = 'inc';
+            var shapingCraft = 'knit';
+            var yarnMode = 'pattern';
+            var yarnUnit = 'm';
+            var yarnCraft = 'crochet';
+            var yarnWeight = 'dk';
+            var yarnBuffer = 10;
+            var needleCat = 'crochet';
+
+            var svgDyn = document.getElementById('yrSvgDynamic');
+            var svgCap = document.getElementById('yrSvgCaptionLeft');
+
+            function el(tag, attrs, text) {
+              var node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+              for (var k in attrs) {
+                if (Object.prototype.hasOwnProperty.call(attrs, k)) {
+                  node.setAttribute(k, attrs[k]);
+                }
+              }
+              if (text !== undefined) node.textContent = text;
+              return node;
+            }
+
+            function renderGaugeSvg(pSts, pRows, uSts, uRows, outSts, outRows) {
+              while (svgDyn.firstChild) svgDyn.removeChild(svgDyn.firstChild);
+              svgCap.textContent = 'Diagram: Pattern gauge vs your swatch size (' + (gaugeUnit === 'cm' ? '10x10 cm' : '4x4 in') + ')';
+
+              svgDyn.appendChild(el('text', { x: 24, y: 28, 'font-family': 'ui-monospace, monospace', 'font-size': 11, 'font-weight': 700, fill: '#475569' }, 'PATTERN SWATCH'));
+              svgDyn.appendChild(el('rect', { x: 24, y: 40, width: 132, height: 112, rx: 4, fill: '#FFFFFF', stroke: '#0F172A', 'stroke-width': 2 }));
+              for (var i = 1; i < 4; i++) {
+                svgDyn.appendChild(el('line', { x1: 24 + i * 33, y1: 40, x2: 24 + i * 33, y2: 152, stroke: '#E2E8F0', 'stroke-width': 1 }));
+                svgDyn.appendChild(el('line', { x1: 24, y1: 40 + i * 28, x2: 156, y2: 40 + i * 28, stroke: '#E2E8F0', 'stroke-width': 1 }));
+              }
+              svgDyn.appendChild(el('text', { x: 90, y: 92, 'text-anchor': 'middle', 'font-family': 'ui-monospace, monospace', 'font-size': 13, 'font-weight': 700, fill: '#0F172A' }, pSts + ' sts'));
+              svgDyn.appendChild(el('text', { x: 90, y: 112, 'text-anchor': 'middle', 'font-family': 'ui-monospace, monospace', 'font-size': 12, fill: '#475569' }, pRows + ' rows'));
+
+              svgDyn.appendChild(el('text', { x: 180, y: 100, 'text-anchor': 'middle', 'font-family': 'ui-monospace, monospace', 'font-size': 18, 'font-weight': 700, fill: '#C2410C' }, '->'));
+
+              svgDyn.appendChild(el('text', { x: 204, y: 28, 'font-family': 'ui-monospace, monospace', 'font-size': 11, 'font-weight': 700, fill: '#C2410C' }, 'YOUR SWATCH'));
+              svgDyn.appendChild(el('rect', { x: 204, y: 40, width: 132, height: 112, rx: 4, fill: '#FFF7ED', stroke: '#C2410C', 'stroke-width': 2 }));
+              svgDyn.appendChild(el('text', { x: 270, y: 92, 'text-anchor': 'middle', 'font-family': 'ui-monospace, monospace', 'font-size': 13, 'font-weight': 700, fill: '#9A3412' }, uSts + ' sts'));
+              svgDyn.appendChild(el('text', { x: 270, y: 112, 'text-anchor': 'middle', 'font-family': 'ui-monospace, monospace', 'font-size': 12, fill: '#9A3412' }, uRows + ' rows'));
+
+              svgDyn.appendChild(el('rect', { x: 24, y: 172, width: 312, height: 42, rx: 4, fill: '#FFFFFF', stroke: '#CBD5E1', 'stroke-width': 1.5 }));
+              svgDyn.appendChild(el('text', { x: 180, y: 197, 'text-anchor': 'middle', 'font-family': 'ui-monospace, monospace', 'font-size': 12, 'font-weight': 700, fill: '#0F172A' }, 'ADJUSTED PATTERN: ' + outSts + ' sts x ' + outRows + ' rows'));
+            }
+
+            function distributeIntervals(totalPlain, slotCount) {
+              var base = Math.floor(totalPlain / slotCount);
+              var rem = totalPlain % slotCount;
+              if (rem === 0) {
+                var arr = [];
+                for (var k = 0; k < slotCount; k++) arr.push(base);
+                return arr;
+              }
+              var extras = [];
+              for (var z = 0; z < slotCount; z++) extras.push(0);
+              if (slotCount % 2 === 1 || rem % 2 === 0) {
+                var centerTakesOne = slotCount % 2 === 1 && rem % 2 === 1;
+                if (centerTakesOne) extras[Math.floor(slotCount / 2)] = 1;
+                var half = Math.floor(slotCount / 2);
+                var sideExtras = Math.floor((rem - (centerTakesOne ? 1 : 0)) / 2);
+                if (half > 0 && sideExtras > 0) {
+                  for (var i = 0; i < half; i++) {
+                    var prev = Math.floor((i * sideExtras) / half);
+                    var curr = Math.floor(((i + 1) * sideExtras) / half);
+                    var bit = curr - prev;
+                    extras[i] = bit;
+                    extras[slotCount - 1 - i] = bit;
+                  }
+                }
+              } else {
+                for (var j = 0; j < slotCount; j++) {
+                  var p = Math.floor((j * rem) / slotCount);
+                  var c = Math.floor(((j + 1) * rem) / slotCount);
+                  extras[j] = c - p;
+                }
+              }
+              var out = [];
+              for (var m = 0; m < slotCount; m++) out.push(base + extras[m]);
+              return out;
+            }
+
+            function updateGauge() {
+              var pSts = parseFloat(document.getElementById('yrPatSts').value);
+              var pRows = parseFloat(document.getElementById('yrPatRows').value);
+              var uSts = parseFloat(document.getElementById('yrUserSts').value);
+              var uRows = parseFloat(document.getElementById('yrUserRows').value);
+              var tSts = parseFloat(document.getElementById('yrTargetSts').value);
+              var tRows = parseFloat(document.getElementById('yrTargetRows').value);
+
+              if (!(pSts > 0 && pRows > 0 && uSts > 0 && uRows > 0 && tSts > 0 && tRows > 0)) {
+                document.getElementById('yrOutGaugeSts').textContent = '—';
+                document.getElementById('yrOutGaugeRows').textContent = '—';
+                document.getElementById('yrGaugeFormula').textContent = 'Enter positive stitch and row counts.';
+                return;
+              }
+
+              var sRatio = uSts / pSts;
+              var rRatio = uRows / pRows;
+              var newSts = Math.round(tSts * sRatio);
+              var newRows = Math.round(tRows * rRatio);
+
+              document.getElementById('yrOutGaugeSts').textContent = newSts + ' sts';
+              document.getElementById('yrOutGaugeStsRatio').textContent = 'Ratio: ' + sRatio.toFixed(3) + '×';
+              document.getElementById('yrOutGaugeRows').textContent = newRows + ' rows';
+              document.getElementById('yrOutGaugeRowsRatio').textContent = 'Ratio: ' + rRatio.toFixed(3) + '×';
+              document.getElementById('yrGaugeFormula').textContent =
+                'round(' + tSts + ' × ' + uSts + ' / ' + pSts + ') = ' + newSts + ' sts • ' +
+                'round(' + tRows + ' × ' + uRows + ' / ' + pRows + ') = ' + newRows + ' rows';
+
+              if (activeTab === 'gauge') {
+                renderGaugeSvg(pSts, pRows, uSts, uRows, newSts, newRows);
+              }
+            }
+
+            function updateShaping() {
+              var curr = parseInt(document.getElementById('yrCurrSts').value, 10);
+              var delta = parseInt(document.getElementById('yrDeltaSts').value, 10);
+              var sumEl = document.getElementById('yrOutShapingSummary');
+              var instrEl = document.getElementById('yrOutShapingInstr');
+              var legEl = document.getElementById('yrOutShapingLegend');
+              var formEl = document.getElementById('yrShapingFormula');
+
+              legEl.textContent = shapingCraft === 'knit'
+                ? 'K = Knit • M1 = Make 1 • K2tog = Knit 2 together'
+                : 'sc = Single crochet • inc = Increase • dec = Decrease';
+              document.getElementById('yrDeltaLabel').textContent =
+                shapingMode === 'inc' ? 'Stitches to Add' : 'Stitches to Remove';
+
+              if (!Number.isFinite(curr) || !Number.isFinite(delta) || curr < 2 || delta < 1) {
+                sumEl.textContent = 'Result: —';
+                instrEl.textContent = 'Enter at least 2 current stitches and 1 change.';
+                return;
+              }
+              if (shapingMode === 'dec' && delta > Math.floor(curr / 2)) {
+                sumEl.textContent = 'Decrease limit exceeded';
+                instrEl.textContent = 'Max decrease for ' + curr + ' sts is ' + Math.floor(curr / 2) + ' sts.';
+                formEl.textContent = 'Each decrease consumes 2 existing stitches.';
+                return;
+              }
+
+              var plainTotal = shapingMode === 'inc' ? curr : curr - 2 * delta;
+              var intervals = distributeIntervals(plainTotal, delta + 1);
+              var rawSegs = [];
+              for (var i = 0; i < delta; i++) {
+                rawSegs.push({ plain: intervals[i], action: true });
+              }
+              if (intervals[intervals.length - 1] > 0) {
+                rawSegs.push({ plain: intervals[intervals.length - 1], action: false });
+              }
+
+              var compressed = [];
+              for (var j = 0; j < rawSegs.length; j++) {
+                var cur = rawSegs[j];
+                if (compressed.length > 0 && compressed[compressed.length - 1].plain === cur.plain && compressed[compressed.length - 1].action === cur.action) {
+                  compressed[compressed.length - 1].repeat += 1;
+                } else {
+                  compressed.push({ plain: cur.plain, action: cur.action, repeat: 1 });
+                }
+              }
+
+              var actionTok = shapingCraft === 'knit'
+                ? (shapingMode === 'inc' ? 'M1' : 'K2tog')
+                : (shapingMode === 'inc' ? 'inc' : 'dec');
+              var plainPrefix = shapingCraft === 'knit' ? 'K' : 'sc ';
+              var parts = [];
+              for (var p = 0; p < compressed.length; p++) {
+                var seg = compressed[p];
+                var inner = [];
+                if (seg.plain > 0) inner.push(plainPrefix + seg.plain);
+                if (seg.action) inner.push(actionTok);
+                var step = inner.join(', ');
+                parts.push(seg.repeat > 1 ? '[' + step + '] × ' + seg.repeat : step);
+              }
+              var resTotal = shapingMode === 'inc' ? curr + delta : curr - delta;
+              sumEl.textContent = 'Result: ' + curr + ' → ' + resTotal + ' sts';
+              instrEl.textContent = parts.join(', ');
+              formEl.textContent = delta + ' shaping points balanced evenly across ' + (delta + 1) + ' stitch intervals.';
+
+              if (activeTab === 'shaping') {
+                while (svgDyn.firstChild) svgDyn.removeChild(svgDyn.firstChild);
+                svgCap.textContent = 'Diagram: Balanced stitch markers across row width';
+                svgDyn.appendChild(el('text', { x: 24, y: 28, 'font-family': 'ui-monospace, monospace', 'font-size': 11, 'font-weight': 700, fill: '#0F172A' }, 'ROW DISTRIBUTION (' + delta + ' SHAPING POINTS)'));
+                svgDyn.appendChild(el('line', { x1: 28, y1: 112, x2: 332, y2: 112, stroke: '#0F172A', 'stroke-width': 3, 'stroke-linecap': 'round' }));
+                var markers = Math.min(delta, 18);
+                for (var m = 1; m <= markers; m++) {
+                  var mx = 28 + (304 * m) / (markers + 1);
+                  svgDyn.appendChild(el('circle', { cx: mx.toFixed(1), cy: 112, r: 6, fill: shapingMode === 'inc' ? '#EA580C' : '#0F766E' }));
+                  svgDyn.appendChild(el('line', { x1: mx.toFixed(1), y1: 76, x2: mx.toFixed(1), y2: 102, stroke: '#94A3B8', 'stroke-width': 1.5, 'stroke-dasharray': '3 3' }));
+                }
+                svgDyn.appendChild(el('text', { x: 180, y: 158, 'text-anchor': 'middle', 'font-family': 'ui-monospace, monospace', 'font-size': 12, 'font-weight': 700, fill: '#0F172A' }, curr + ' sts -> ' + resTotal + ' sts'));
+                svgDyn.appendChild(el('text', { x: 180, y: 188, 'text-anchor': 'middle', 'font-family': 'ui-monospace, monospace', 'font-size': 11, fill: '#475569' }, parts.join(', ').slice(0, 46)));
+              }
+            }
+
+            function updateYarn() {
+              var skeinLen = parseFloat(document.getElementById('yrSkeinLen').value);
+              var skeinWt = parseFloat(document.getElementById('yrSkeinWt').value);
+              var outSkeins = document.getElementById('yrOutYarnSkeins');
+              var outLen = document.getElementById('yrOutYarnLen');
+              var outWt = document.getElementById('yrOutYarnWeight');
+              var outSpare = document.getElementById('yrOutYarnSpare');
+              var formEl = document.getElementById('yrYarnFormula');
+              var wtUnit = yarnUnit === 'm' ? 'g' : 'oz';
+
+              var needed = NaN;
+              if (!(skeinLen > 0)) {
+                outSkeins.textContent = '—';
+                outLen.textContent = '—';
+                formEl.textContent = 'Enter a positive skein length.';
+                return;
+              }
+
+              if (yarnMode === 'pattern') {
+                var patLen = parseFloat(document.getElementById('yrYarnPatLen').value);
+                var scale = parseFloat(document.getElementById('yrYarnScale').value);
+                if (!(patLen > 0 && scale > 0)) {
+                  outSkeins.textContent = '—';
+                  outLen.textContent = '—';
+                  formEl.textContent = 'Enter positive pattern length and size scale.';
+                  return;
+                }
+                needed = patLen * (scale / 100.0) * (1.0 + yarnBuffer / 100.0);
+                formEl.textContent = 'ceil((' + patLen + ' × ' + (scale / 100).toFixed(2) + ' × ' + (1 + yarnBuffer / 100).toFixed(2) + ') / ' + skeinLen + ') = ' + Math.max(1, Math.ceil(needed / skeinLen)) + ' skeins';
+              } else {
+                var w = parseFloat(document.getElementById('yrYarnWidth').value);
+                var h = parseFloat(document.getElementById('yrYarnHeight').value);
+                if (!(w > 0 && h > 0)) {
+                  outSkeins.textContent = '—';
+                  outLen.textContent = '—';
+                  formEl.textContent = 'Enter positive project width and length.';
+                  return;
+                }
+                var wCm = yarnUnit === 'yd' ? w * 2.54 : w;
+                var hCm = yarnUnit === 'yd' ? h * 2.54 : h;
+                var baseTable = { fingering: 16.0, dk: 12.5, worsted: 10.5, bulky: 8.0 };
+                var factor = yarnCraft === 'crochet' ? 1.30 : 1.0;
+                var baseM = ((wCm * hCm) / 100.0) * (baseTable[yarnWeight] || 12.5) * factor;
+                var baseInUnit = yarnUnit === 'yd' ? baseM / 0.9144 : baseM;
+                needed = baseInUnit * (1.0 + yarnBuffer / 100.0);
+                formEl.textContent = yarnCraft + ' (' + yarnWeight.toUpperCase() + '): ' + Math.round(needed) + ' ' + yarnUnit + ' needed (+' + yarnBuffer + '% buffer).';
+              }
+
+              var skeins = Math.max(1, Math.ceil(needed / skeinLen));
+              var spare = Math.max(0, skeins * skeinLen - needed);
+              var mTotal = yarnUnit === 'm' ? needed : needed * 0.9144;
+              var ydTotal = yarnUnit === 'yd' ? needed : needed / 0.9144;
+
+              outSkeins.textContent = skeins + ' skeins';
+              outLen.textContent = Math.round(mTotal) + ' m • ' + Math.round(ydTotal) + ' yd';
+              outWt.textContent = (skeinWt > 0) ? ('Est. weight: ' + Math.round(skeins * skeinWt) + ' ' + wtUnit) : 'Weight: optional';
+              outSpare.textContent = 'Spare: +' + Math.round(spare) + ' ' + yarnUnit;
+
+              if (activeTab === 'yarn') {
+                while (svgDyn.firstChild) svgDyn.removeChild(svgDyn.firstChild);
+                svgCap.textContent = 'Diagram: Purchased skeins vs estimated project usage';
+                svgDyn.appendChild(el('text', { x: 24, y: 28, 'font-family': 'ui-monospace, monospace', 'font-size': 11, 'font-weight': 700, fill: '#0F172A' }, 'SKEIN COVERAGE (' + skeins + ' SKEINS = ' + Math.round(skeins * skeinLen) + ' ' + yarnUnit + ')'));
+                var shown = Math.min(skeins, 8);
+                for (var s = 0; s < shown; s++) {
+                  var sx = 24 + (s % 4) * 80;
+                  var sy = 48 + Math.floor(s / 4) * 52;
+                  svgDyn.appendChild(el('rect', { x: sx, y: sy, width: 68, height: 38, rx: 10, fill: '#FFF7ED', stroke: '#C2410C', 'stroke-width': 2 }));
+                  svgDyn.appendChild(el('text', { x: sx + 34, y: sy + 23, 'text-anchor': 'middle', 'font-family': 'ui-monospace, monospace', 'font-size': 11, 'font-weight': 700, fill: '#9A3412' }, '#' + (s + 1)));
+                }
+                svgDyn.appendChild(el('rect', { x: 24, y: 168, width: 312, height: 42, rx: 4, fill: '#FFFFFF', stroke: '#CBD5E1', 'stroke-width': 1.5 }));
+                svgDyn.appendChild(el('text', { x: 180, y: 193, 'text-anchor': 'middle', 'font-family': 'ui-monospace, monospace', 'font-size': 12, 'font-weight': 700, fill: '#0F172A' }, 'NEEDED: ' + Math.round(needed) + ' ' + yarnUnit + ' • SPARE: +' + Math.round(spare) + ' ' + yarnUnit));
+              }
+            }
+
+            function renderNeedles() {
+              var q = (document.getElementById('yrNeedleSearch').value || '').trim().toLowerCase();
+              var src = needleCat === 'crochet' ? CROCHET_HOOKS : KNITTING_NEEDLES;
+              var filtered = src.filter(function (row) {
+                if (!q) return true;
+                return row.some(function (cell) { return cell.toLowerCase().indexOf(q) !== -1; });
+              });
+              var tbody = document.getElementById('yrNeedleTbody');
+              tbody.innerHTML = filtered.map(function (r) {
+                return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td><td>' + r[2] + '</td><td class="prose-cell">' + r[3] + '</td></tr>';
+              }).join('');
+              if (activeTab === 'needles') {
+                while (svgDyn.firstChild) svgDyn.removeChild(svgDyn.firstChild);
+                svgCap.textContent = 'Diagram: 4-system hook & needle sizing scale (2.0 mm – 15.0 mm)';
+                svgDyn.appendChild(el('text', { x: 24, y: 28, 'font-family': 'ui-monospace, monospace', 'font-size': 11, 'font-weight': 700, fill: '#0F172A' }, needleCat === 'crochet' ? 'CROCHET HOOK DIAMETERS' : 'KNITTING NEEDLE DIAMETERS'));
+                var sample = filtered.slice(0, 5);
+                if (sample.length === 0) sample = src.slice(0, 5);
+                for (var s = 0; s < sample.length; s++) {
+                  var row = sample[s];
+                  var mmVal = parseFloat(row[0]) || 4.0;
+                  var barW = Math.min(220, Math.max(26, mmVal * 15));
+                  var yy = 48 + s * 32;
+                  svgDyn.appendChild(el('rect', { x: 24, y: yy, width: barW.toFixed(1), height: 18, rx: 4, fill: s === 0 ? '#EA580C' : '#CBD5E1' }));
+                  svgDyn.appendChild(el('text', { x: 256, y: yy + 13, 'font-family': 'ui-monospace, monospace', 'font-size': 11, 'font-weight': 700, fill: '#0F172A' }, row[0] + ' | US ' + row[1]));
+                }
+              }
+            }
+
+            document.querySelectorAll('#yarnRowTool [data-yr-tab]').forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                document.querySelectorAll('#yarnRowTool [data-yr-tab]').forEach(function (b) {
+                  b.classList.remove('is-active');
+                  b.setAttribute('aria-selected', 'false');
+                });
+                btn.classList.add('is-active');
+                btn.setAttribute('aria-selected', 'true');
+                activeTab = btn.getAttribute('data-yr-tab') || 'gauge';
+                document.getElementById('yrPanelGauge').style.display = activeTab === 'gauge' ? '' : 'none';
+                document.getElementById('yrPanelShaping').style.display = activeTab === 'shaping' ? '' : 'none';
+                document.getElementById('yrPanelYarn').style.display = activeTab === 'yarn' ? '' : 'none';
+                document.getElementById('yrPanelNeedles').style.display = activeTab === 'needles' ? '' : 'none';
+                if (activeTab === 'gauge') updateGauge();
+                if (activeTab === 'shaping') updateShaping();
+                if (activeTab === 'yarn') updateYarn();
+                if (activeTab === 'needles') renderNeedles();
+              });
+            });
+
+            document.querySelectorAll('#yarnRowTool [data-yr-gunit]').forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                document.querySelectorAll('#yarnRowTool [data-yr-gunit]').forEach(function (b) { b.classList.remove('is-active'); });
+                btn.classList.add('is-active');
+                gaugeUnit = btn.getAttribute('data-yr-gunit') || 'cm';
+                var lbl = gaugeUnit === 'cm' ? '/ 10cm' : '/ 4in';
+                ['yrUnitStsA', 'yrUnitRowsA', 'yrUnitStsB', 'yrUnitRowsB'].forEach(function (id) {
+                  document.getElementById(id).textContent = lbl;
+                });
+                updateGauge();
+              });
+            });
+
+            ['yrPatSts', 'yrPatRows', 'yrUserSts', 'yrUserRows', 'yrTargetSts', 'yrTargetRows'].forEach(function (id) {
+              document.getElementById(id).addEventListener('input', updateGauge);
+            });
+
+            document.querySelectorAll('#yarnRowTool [data-yr-smode]').forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                document.querySelectorAll('#yarnRowTool [data-yr-smode]').forEach(function (b) { b.classList.remove('is-active'); });
+                btn.classList.add('is-active');
+                shapingMode = btn.getAttribute('data-yr-smode') || 'inc';
+                updateShaping();
+              });
+            });
+
+            document.querySelectorAll('#yarnRowTool [data-yr-scraft]').forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                document.querySelectorAll('#yarnRowTool [data-yr-scraft]').forEach(function (b) { b.classList.remove('is-active'); });
+                btn.classList.add('is-active');
+                shapingCraft = btn.getAttribute('data-yr-scraft') || 'knit';
+                updateShaping();
+              });
+            });
+
+            document.getElementById('yrCurrSts').addEventListener('input', updateShaping);
+            document.getElementById('yrDeltaSts').addEventListener('input', updateShaping);
+
+            document.querySelectorAll('#yarnRowTool [data-yr-ncat]').forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                document.querySelectorAll('#yarnRowTool [data-yr-ncat]').forEach(function (b) { b.classList.remove('is-active'); });
+                btn.classList.add('is-active');
+                needleCat = btn.getAttribute('data-yr-ncat') || 'crochet';
+                renderNeedles();
+              });
+            });
+            document.getElementById('yrNeedleSearch').addEventListener('input', renderNeedles);
+
+            document.querySelectorAll('#yarnRowTool [data-yr-ymode]').forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                document.querySelectorAll('#yarnRowTool [data-yr-ymode]').forEach(function (b) { b.classList.remove('is-active'); });
+                btn.classList.add('is-active');
+                yarnMode = btn.getAttribute('data-yr-ymode') || 'pattern';
+                document.getElementById('yrYarnPatternInputs').style.display = yarnMode === 'pattern' ? '' : 'none';
+                document.getElementById('yrYarnAreaWrap').style.display = yarnMode === 'area' ? '' : 'none';
+                updateYarn();
+              });
+            });
+
+            document.querySelectorAll('#yarnRowTool [data-yr-yunit]').forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                document.querySelectorAll('#yarnRowTool [data-yr-yunit]').forEach(function (b) { b.classList.remove('is-active'); });
+                btn.classList.add('is-active');
+                yarnUnit = btn.getAttribute('data-yr-yunit') || 'm';
+                var dim = yarnUnit === 'm' ? 'cm' : 'in';
+                var wt = yarnUnit === 'm' ? 'g' : 'oz';
+                document.getElementById('yrYarnUnitLenA').textContent = yarnUnit;
+                document.getElementById('yrYarnUnitLenB').textContent = yarnUnit;
+                document.getElementById('yrYarnUnitWt').textContent = wt;
+                document.getElementById('yrYarnDimA').textContent = dim;
+                document.getElementById('yrYarnDimB').textContent = dim;
+                updateYarn();
+              });
+            });
+
+            document.querySelectorAll('#yarnRowTool [data-yr-ycraft]').forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                document.querySelectorAll('#yarnRowTool [data-yr-ycraft]').forEach(function (b) { b.classList.remove('is-active'); });
+                btn.classList.add('is-active');
+                yarnCraft = btn.getAttribute('data-yr-ycraft') || 'crochet';
+                updateYarn();
+              });
+            });
+
+            document.querySelectorAll('#yarnRowTool [data-yr-yweight]').forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                document.querySelectorAll('#yarnRowTool [data-yr-yweight]').forEach(function (b) { b.classList.remove('is-active'); });
+                btn.classList.add('is-active');
+                yarnWeight = btn.getAttribute('data-yr-yweight') || 'dk';
+                updateYarn();
+              });
+            });
+
+            document.querySelectorAll('#yarnRowTool [data-yr-ybuf]').forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                document.querySelectorAll('#yarnRowTool [data-yr-ybuf]').forEach(function (b) { b.classList.remove('is-active'); });
+                btn.classList.add('is-active');
+                yarnBuffer = parseFloat(btn.getAttribute('data-yr-ybuf') || '10');
+                updateYarn();
+              });
+            });
+
+            ['yrYarnPatLen', 'yrYarnScale', 'yrYarnWidth', 'yrYarnHeight', 'yrSkeinLen', 'yrSkeinWt'].forEach(function (id) {
+              document.getElementById(id).addEventListener('input', updateYarn);
+            });
+
+            updateGauge();
+            updateYarn();
+            renderNeedles();
+          })();
+        </script>
+        <div class="cta-strip">
+          <div class="cta-strip-copy">
+            <strong>Read PDF charts with saved row &amp; column markers offline</strong>
+            <span>Track stitches, amigurumi rounds, and project time one-handed with zero storage permissions required, no login, and no subscriptions.</span>
+          </div>
+          <a href="https://play.google.com/store/apps/details?id=click.neilstudio.rowcounter&amp;referrer=utm_source%3Dneilstudio_web%26utm_medium%3Dweb_tool%26utm_campaign%3Dyarnrow_launch" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+            Get YarnRow on Google Play &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULAS & METHOD -->
+    <section class="section" id="formulas">
+      <div class="container">
+        <div class="section-header-stack">
+          <div class="section-tag">Reference Formulas</div>
+          <h2 class="section-title">Core Knitting &amp; Crochet Reference Formulas</h2>
+          <p class="section-desc">Exact math shared between the browser calculator above and the YarnRow Android utilities.</p>
+        </div>
+        <div class="formula-grid">
+          <div class="formula-card">
+            <h3>Gauge Stitch Resizer</h3>
+            <div class="formula-box">New Stitches = round(Target_Stitches * (Your_Swatch / Pattern_Swatch))</div>
+            <p class="formula-note">Works equivalently on 10x10 cm swatches and 4x4 in swatches to keep garment width and length true to pattern.</p>
+          </div>
+          <div class="formula-card">
+            <h3>Even Increase / Decrease</h3>
+            <div class="formula-box">Plain_Total = Current - (Decrease ? 2 * Delta : 0); spread across (Delta + 1) slots</div>
+            <p class="formula-note">Mirrors remainders symmetrically from both edges so shaping stitches never clump.</p>
+          </div>
+          <div class="formula-card">
+            <h3>Yarn Yardage &amp; Skein Estimate</h3>
+            <div class="formula-box">Skeins = ceil(Pattern_Length * Size_Scale * (1 + Buffer) / Skein_Length)</div>
+            <p class="formula-note">Estimates total meters/yards, spare yarn, and weight from pattern requirements or project width x length (applying 1.3x crochet yarn factor).</p>
+          </div>
+          <div class="formula-card">
+            <h3>Metric / Imperial Swatch</h3>
+            <div class="formula-box">Inches = Centimeters / 2.54; Rows_Per_cm = Swatch_Rows / 10</div>
+            <p class="formula-note">Convert pattern and user tension consistently before resizing sweaters, blankets, or socks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SCREENSHOTS -->
+    <section class="section section-subtle" id="screenshots">
+      <div class="container">
+        <div class="section-header-stack">
+          <div class="section-tag">Android App UI</div>
+          <h2 class="section-title">YarnRow — Crochet &amp; Knitting Row Counter Screenshots</h2>
+          <p class="section-desc">Clean, jobsite-ready Android screens built for instant results with zero clutter.</p>
+        </div>
+
+        <div class="screenshots-grid">
+          <figure class="screenshot-card">
+            <img src="../../assets/screenshots/crochet-row-counter/01_workspace_light.png" alt="YarnRow light workspace with PDF chart, persistent H/V markers, row note, and main row counter" loading="lazy">
+            <figcaption class="screenshot-caption">Workspace (Warm Cream): PDF pattern + Row/Col markers + sticky Row Counter</figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="../../assets/screenshots/crochet-row-counter/02_workspace_dark.png" alt="YarnRow dark mode workspace showing linked repeat cycle alert and hands-free volume counting" loading="lazy">
+            <figcaption class="screenshot-caption">Dark Mode, Volume Key Counting &amp; Synced Repeat Alerts</figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="../../assets/screenshots/crochet-row-counter/03_tools_yarn_light.png" alt="YarnRow yarn yardage and skein estimator calculator on Android" loading="lazy">
+            <figcaption class="screenshot-caption">Yarn Yardage &amp; Skein Estimator (m/g &amp; yd/oz)</figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="../../assets/screenshots/crochet-row-counter/04_tools_gauge_light.png" alt="YarnRow built-in gauge resizer calculator on Android" loading="lazy">
+            <figcaption class="screenshot-caption">Gauge Resizer (10x10 cm &amp; 4x4 in swatches)</figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="../../assets/screenshots/crochet-row-counter/05_tools_shaping_light.png" alt="YarnRow increase and decrease evenly stitch calculator" loading="lazy">
+            <figcaption class="screenshot-caption">Even Increase / Decrease Shaping Instructions</figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="../../assets/screenshots/crochet-row-counter/06_hub_offline_light.png" alt="YarnRow projects hub showing unlimited offline crochet and knitting projects" loading="lazy">
+            <figcaption class="screenshot-caption">Projects Hub: Row &amp; Round tracking + local ZIP/JSON backup</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CHANGELOG -->
+    <section class="section section-subtle" id="changelog">
+      <div class="container">
+        <div class="section-header-stack">
+          <div class="section-tag">Release History</div>
+          <h2 class="section-title">Changelog</h2>
+        </div>
+        <div class="changelog-list">
+          <div class="changelog-item">
+            <div class="changelog-head">
+              <span class="version-tag">v1.0.0</span>
+              <span class="changelog-date">Initial Release</span>
+            </div>
+            <ul>
+              <li>100% offline project &amp; multi-part tracking for knitting, crochet, and amigurumi with Row / Round counters, built-in project timer, tap-to-edit, and optional hands-free Volume Button counting (Vol+ / Vol-).</li>
+              <li>Multi-page PDF &amp; photo pattern viewer with no storage permissions required.</li>
+              <li>Saved Horizontal (Row) and Vertical (Column) markers stored per page on your device along with zoom, pan, mask, and lock states.</li>
+              <li>Linked repeat counters (auto-resetting to 1), row notes, Yarn Skein Calculator, Gauge Resizer, Even Inc/Dec Calculator, mm/US/UK/JP converter, 3-step Quick Guide, and EN/DE/JA localization.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOPIC SILO GUIDES -->
+    <section class="section" id="guides">
+      <div class="container">
+        <div class="section-header-stack">
+          <div class="section-tag">Field Reference</div>
+          <h2 class="section-title">Knitting &amp; Crochet Reference Guides</h2>
+          <p class="section-desc">Charts and step-by-step math guides inside the YarnRow topic silo.</p>
+        </div>
+        <div class="guides-grid">
+          <a href="crochet-hook-and-knitting-needle-size-chart.html" class="guide-card">
+            <h3>Crochet Hook &amp; Knitting Needle Size Chart</h3>
+            <p>Complete Metric (mm), US, old UK, and Japanese (JP 号数) conversion tables for crochet hooks and knitting needles.</p>
+            <span>Read reference &rarr;</span>
+          </a>
+          <a href="how-to-calculate-knitting-gauge-and-resize-pattern.html" class="guide-card">
+            <h3>How to Calculate Knitting Gauge &amp; Resize Patterns</h3>
+            <p>Learn the 10x10 cm and 4x4 in swatch resizing equations so substituted yarn or needle sizes still fit cleanly.</p>
+            <span>Read reference &rarr;</span>
+          </a>
+          <a href="increase-decrease-stitches-evenly-guide.html" class="guide-card">
+            <h3>Increase &amp; Decrease Stitches Evenly Guide</h3>
+            <p>Symmetrical interval distribution formulas and worked Knitting (K/M1/K2tog) and Crochet (sc/inc/dec) shaping examples.</p>
+            <span>Read reference &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ & BOTTOM CTA -->
+    <section class="section section-subtle" id="faq">
+      <div class="container">
+        <div class="section-header-stack">
+          <div class="section-tag">FAQ</div>
+          <h2 class="section-title">YarnRow — Crochet &amp; Knitting Row Counter FAQ</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Does YarnRow require an account, login, or monthly subscription?</h3>
+            <p>No. YarnRow works 100% offline with zero login and zero subscription. Unlimited knitting, crochet, and amigurumi projects, PDF chart tracking, saved markers, stitch counters, project timer, craft calculators, and local backups are free to use with light, non-intrusive ads, or an optional one-time Remove Ads Lifetime purchase.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Are horizontal and vertical chart markers saved when closing the app?</h3>
+            <p>Yes. Both Horizontal (Row) and Vertical (Column) marker positions, thickness, color, opacity, lock state, page number, zoom scale, and pan offset are saved privately on your device so they restore right where you left them.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Does YarnRow require Storage or Camera permissions to load PDF patterns?</h3>
+            <p>No. Pattern PDFs and images are imported through Android&#x27;s built-in system file picker and copied into private app storage — no storage, media, or camera permissions required.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How can I back up my projects if I switch phones?</h3>
+            <p>Open Settings -&gt; Local Backup &amp; Restore to export a lightweight JSON backup or a full ZIP archive containing all projects, parts, counters, notes, marker positions, and imported PDF/image pattern files.</p>
+          </div>
+        </div>
+
+        <div class="cta-strip" style="margin-top: 24px;">
+          <div class="cta-strip-copy">
+            <strong>Run YarnRow — Crochet &amp; Knitting Row Counter 100% Offline</strong>
+            <span>Download YarnRow — Crochet &amp; Knitting Row Counter on Google Play — Android 7.0+, no login required.</span>
+          </div>
+          <a href="https://play.google.com/store/apps/details?id=click.neilstudio.rowcounter&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlanding" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+            Get it on Google Play &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h4>NeilStudio</h4>
+          <p>Mobile technology and digital media studio building Android utilities, Wear OS watch faces, and cross-platform content.</p>
+        </div>
+        <div class="footer-col">
+          <h5>This App</h5>
+          <ul class="footer-links">
+            <li><a href="https://play.google.com/store/apps/details?id=click.neilstudio.rowcounter&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlanding" target="_blank" rel="noopener noreferrer">Google Play Store</a></li>
+            <li><a href="#screenshots">Screenshots</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="crochet-hook-and-knitting-needle-size-chart.html">Crochet Hook &amp; Knitting Needle Size Chart</a></li>
+            <li><a href="how-to-calculate-knitting-gauge-and-resize-pattern.html">How to Calculate Knitting Gauge &amp; Resize Patterns</a></li>
+            <li><a href="increase-decrease-stitches-evenly-guide.html">Increase &amp; Decrease Stitches Evenly Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Directory</h5>
+          <ul class="footer-links">
+            <li><a href="../../index.html">Home</a></li>
+            <li><a href="../index.html">All Apps</a></li>
+            <li><a href="mailto:neilstudio.feedback@gmail.com">Support Email</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 NeilStudio (<a href="https://neilstudio.click/">neilstudio.click</a>). All rights reserved.</div>
+        <div><a href="privacy.html">Privacy Policy</a> &bull; <a href="mailto:neilstudio.feedback@gmail.com">neilstudio.feedback@gmail.com</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    if (navToggle && navMenu) {
+      navToggle.addEventListener('click', () => navMenu.classList.toggle('is-active'));
+      navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => navMenu.classList.remove('is-active'));
+      });
+    }
+  </script>
+</body>
+</html>
