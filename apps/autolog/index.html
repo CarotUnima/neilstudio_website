@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoLog — Car Maintenance Log &amp; Fuel Tool | NeilStudio</title>
+
+  <meta name="description" content="Free offline car maintenance logbook with unlimited vehicles, PDF export, and no GPS or login. Includes an instant km/L, L/100km &amp; MPG fuel converter.">
+  <meta name="keywords" content="car maintenance log, vehicle logbook app, offline car maintenance tracker, fuel efficiency converter, km/L to L/100km, MPG calculator, EV kWh efficiency, printable car maintenance log">
+  <meta name="author" content="NeilStudio">
+  <link rel="canonical" href="https://neilstudio.click/apps/autolog/" />
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://neilstudio.click/apps/autolog/">
+  <meta property="og:title" content="AutoLog — Car Maintenance Log &amp; Fuel Tool | NeilStudio">
+  <meta property="og:description" content="Free offline car maintenance logbook with unlimited vehicles, PDF export, and no GPS or login. Includes an instant km/L, L/100km &amp; MPG fuel converter.">
+  <meta property="og:image" content="https://neilstudio.click/assets/banner-autolog.png">
+
+  <link rel="icon" type="image/png" href="../../assets/favicon.png">
+  <link rel="stylesheet" href="../../style.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "AutoLog \u2014 Car Maintenance Log",
+  "alternateName": "AutoLog",
+  "operatingSystem": "ANDROID",
+  "applicationCategory": "UtilitiesApplication",
+  "url": "https://neilstudio.click/apps/autolog/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=click.neilstudio.autolog&referrer=utm_source%3Dweb%26utm_medium%3Dlanding",
+  "image": "https://neilstudio.click/assets/banner-autolog.png",
+  "description": "Free offline car maintenance logbook with unlimited vehicles, PDF export, and no GPS or login. Includes an instant km/L, L/100km & MPG fuel converter.",
+  "offers": [
+    {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    {
+      "@type": "Offer",
+      "price": "3.99",
+      "priceCurrency": "USD",
+      "description": "Optional one-time Remove Ads Lifetime upgrade"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "NeilStudio",
+    "url": "https://neilstudio.click/"
+  },
+  "softwareVersion": "v1.0.0"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://neilstudio.click/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Apps",
+      "item": "https://neilstudio.click/apps/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "AutoLog \u2014 Car Maintenance Log",
+      "item": "https://neilstudio.click/apps/autolog/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does AutoLog require GPS location or an account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. AutoLog works 100% offline with no login and never requests GPS location or storage permissions. You update your odometer manually in seconds."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many vehicles can I track for free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unlimited. Cars, motorcycles, kei cars, trucks, and EVs are all free with no 1-car or 2-car cap."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I export my car service history when selling my car?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Export a clean A4 PDF service history logbook or UTF-8 CSV spreadsheet anytime, plus a full local ZIP backup containing your receipt photos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does AutoLog stay free without subscriptions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AutoLog uses light, non-intrusive Google AdMob ads (with EEA/UK UMP consent controls) and offers an optional one-time Remove Ads Lifetime upgrade. No subscription, ever."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body style="--accent: #1E3A5F; --accent-hover: #152A45;">
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../../index.html" class="nav-brand">
+        <img src="../../assets/logo.png" alt="NeilStudio Logo" class="nav-logo">
+        <span>NeilStudio</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="../../index.html" class="nav-link">Home</a></li>
+          <li><a href="../index.html" class="nav-link active">Apps</a></li>
+          <li><a href="#tool" class="nav-link">Web Tool</a></li>
+          <li><a href="#screenshots" class="nav-link">Screenshots</a></li>
+          <li><a href="#guides" class="nav-link">Guides</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HEADER -->
+    <section class="app-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html">Apps</a>
+          <span aria-hidden="true">/</span>
+          <span>AutoLog — Car Maintenance Log</span>
+        </nav>
+
+        <div class="app-hero-title-row">
+          <img src="../../assets/icon-autolog.png" alt="AutoLog — Car Maintenance Log App Icon" class="app-hero-icon">
+          <div>
+            <span class="status-badge status-review">Coming Soon — Google Play</span>
+            <h1 class="app-hero-title" style="margin-top: 6px;">AutoLog — Car Maintenance Log</h1>
+          </div>
+        </div>
+
+        <p class="app-hero-subtitle">
+          100% offline car maintenance logbook with unlimited free vehicles, no GPS tracking, no login, smart reminders, fuel &amp; EV (kWh) logs, A4 PDF export, and 1-tap ZIP backup.
+        </p>
+
+        <div class="app-meta-pills">
+          <span class="meta-pill">v1.0.0</span>
+          <span class="meta-pill">Android 7.0+</span>
+          <span class="meta-pill">100% Offline</span>
+          <span class="meta-pill">Unlimited Vehicles</span>
+          <span class="meta-pill">No Login • No GPS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WEB TOOL & CONVERSION CTA -->
+    <section class="tool-section" id="tool">
+      <div class="container">
+<div class="tool-panel" id="autologFuelTool">
+          <div>
+            <div class="tool-controls-head">
+              <span class="tool-label">Fuel Efficiency &amp; Cost-per-Distance Converter</span>
+              <div class="unit-tabs" role="tablist" aria-label="Powertrain mode">
+                <button type="button" class="unit-btn is-active" data-al-tab="fuel" role="tab" aria-selected="true">Fuel (Gas / Diesel)</button>
+                <button type="button" class="unit-btn" data-al-tab="ev" role="tab" aria-selected="false">Electric (EV kWh)</button>
+              </div>
+            </div>
+
+            <!-- TAB 1: LIQUID FUEL -->
+            <div id="alPanelFuel">
+              <div class="preset-row" style="margin-top: 0; margin-bottom: 12px;">
+                <span class="preset-label">Quick Presets:</span>
+                <button type="button" class="preset-btn" data-al-fpreset="5.0">5.0 L/100km</button>
+                <button type="button" class="preset-btn is-active" data-al-fpreset="6.5">6.5 L/100km</button>
+                <button type="button" class="preset-btn" data-al-fpreset="8.0">8.0 L/100km</button>
+                <button type="button" class="preset-btn" data-al-mpg="35">35 MPG (US)</button>
+              </div>
+
+              <div class="calc-inputs">
+                <div class="input-group">
+                  <label for="alL100">Liters per 100 km</label>
+                  <div class="input-wrap">
+                    <input type="number" id="alL100" value="6.5" min="0.1" step="any" inputmode="decimal">
+                    <span class="input-unit">L/100km</span>
+                  </div>
+                </div>
+                <div class="input-group">
+                  <label for="alKmL">Kilometers per Liter</label>
+                  <div class="input-wrap">
+                    <input type="number" id="alKmL" value="15.38" min="0.1" step="any" inputmode="decimal">
+                    <span class="input-unit">km/L</span>
+                  </div>
+                </div>
+                <div class="input-group">
+                  <label for="alMpgUs">US Miles per Gallon</label>
+                  <div class="input-wrap">
+                    <input type="number" id="alMpgUs" value="36.19" min="0.1" step="any" inputmode="decimal">
+                    <span class="input-unit">MPG US</span>
+                  </div>
+                </div>
+                <div class="input-group">
+                  <label for="alMpgUk">UK Miles per Gallon</label>
+                  <div class="input-wrap">
+                    <input type="number" id="alMpgUk" value="43.46" min="0.1" step="any" inputmode="decimal">
+                    <span class="input-unit">MPG UK</span>
+                  </div>
+                </div>
+              </div>
+              <div class="formula-strip" id="alFuelFormula">6.50 L/100km = 15.38 km/L = 36.19 MPG (US) = 43.46 MPG (UK)</div>
+            </div>
+
+            <!-- TAB 2: ELECTRIC (EV) -->
+            <div id="alPanelEv" style="display: none;">
+              <div class="preset-row" style="margin-top: 0; margin-bottom: 12px;">
+                <span class="preset-label">Quick Presets:</span>
+                <button type="button" class="preset-btn" data-al-epreset="14.0">14 kWh/100km</button>
+                <button type="button" class="preset-btn is-active" data-al-epreset="16.0">16 kWh/100km</button>
+                <button type="button" class="preset-btn" data-al-epreset="20.0">20 kWh/100km</button>
+                <button type="button" class="preset-btn" data-al-mikwh="4.0">4.0 mi/kWh</button>
+              </div>
+
+              <div class="calc-inputs">
+                <div class="input-group">
+                  <label for="alKwh100">kWh per 100 km</label>
+                  <div class="input-wrap">
+                    <input type="number" id="alKwh100" value="16.0" min="0.1" step="any" inputmode="decimal">
+                    <span class="input-unit">kWh/100km</span>
+                  </div>
+                </div>
+                <div class="input-group">
+                  <label for="alKmKwh">Kilometers per kWh</label>
+                  <div class="input-wrap">
+                    <input type="number" id="alKmKwh" value="6.25" min="0.1" step="any" inputmode="decimal">
+                    <span class="input-unit">km/kWh</span>
+                  </div>
+                </div>
+                <div class="input-group">
+                  <label for="alMiKwh">Miles per kWh</label>
+                  <div class="input-wrap">
+                    <input type="number" id="alMiKwh" value="3.88" min="0.1" step="any" inputmode="decimal">
+                    <span class="input-unit">mi/kWh</span>
+                  </div>
+                </div>
+              </div>
+              <div class="formula-strip" id="alEvFormula">16.00 kWh/100km = 6.25 km/kWh = 3.88 mi/kWh</div>
+            </div>
+
+            <!-- COST PER DISTANCE & ANNUAL ESTIMATE -->
+            <div style="margin-top: 18px; padding-top: 16px; border-top: 1px solid #E2E8F0;">
+              <div class="tool-controls-head" style="margin-bottom: 10px;">
+                <span class="tool-label">Cost per Distance &amp; Annual Estimate</span>
+                <div class="preset-row" style="margin: 0;">
+                  <button type="button" class="preset-btn is-active" data-al-cur="USD">$ USD</button>
+                  <button type="button" class="preset-btn" data-al-cur="EUR">&euro; EUR</button>
+                  <button type="button" class="preset-btn" data-al-cur="JPY">&yen; JPY</button>
+                </div>
+              </div>
+
+              <div class="calc-inputs">
+                <div class="input-group">
+                  <label for="alPrice" id="alPriceLabel">Fuel Price (per Liter)</label>
+                  <div class="input-wrap">
+                    <input type="number" id="alPrice" value="1.65" min="0" step="any" inputmode="decimal">
+                    <span class="input-unit" id="alPriceUnit">$/L</span>
+                  </div>
+                </div>
+                <div class="input-group">
+                  <label for="alAnnualDist">Annual Distance</label>
+                  <div class="input-wrap">
+                    <input type="number" id="alAnnualDist" value="12000" min="0" step="100" inputmode="numeric">
+                    <span class="input-unit" id="alDistUnit">km/yr</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="calc-results" aria-live="polite">
+                <div class="calc-metric is-primary">
+                  <div class="calc-metric-label">Cost / km</div>
+                  <div class="calc-value" id="alCostKm" style="font-variant-numeric: tabular-nums;">&mdash;</div>
+                </div>
+                <div class="calc-metric">
+                  <div class="calc-metric-label">Cost / 100 km</div>
+                  <div class="calc-value" id="alCost100Km" style="font-variant-numeric: tabular-nums;">&mdash;</div>
+                </div>
+                <div class="calc-metric">
+                  <div class="calc-metric-label">Cost / mi</div>
+                  <div class="calc-value" id="alCostMi" style="font-variant-numeric: tabular-nums;">&mdash;</div>
+                </div>
+                <div class="calc-metric is-primary">
+                  <div class="calc-metric-label">Est. Annual Cost</div>
+                  <div class="calc-value" id="alCostYear" style="font-variant-numeric: tabular-nums;">&mdash;</div>
+                </div>
+              </div>
+              <p style="margin: 10px 0 0; font-size: 0.8rem; color: #64748B;">
+                100% browser-based offline math — no account or data upload. Switch to AutoLog on Android to log real fill-ups, partial tanks, EV charges, and maintenance receipts.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <script>
+        (function () {
+          const MPG_US_FACTOR = 235.214583;
+          const MPG_UK_FACTOR = 282.480936;
+          const KM_PER_MI = 1.609344;
+
+          let mode = 'fuel'; // 'fuel' | 'ev'
+          let currency = 'USD';
+          let syncing = false;
+          let activeL100 = 6.5;
+          let activeKwh100 = 16.0;
+
+          const $ = (id) => document.getElementById(id);
+          const pos = (v) => {
+            const n = parseFloat(String(v).replace(',', '.'));
+            return Number.isFinite(n) && n > 0 ? n : null;
+          };
+          const fmt = (n, d = 2) => (n !== null && Number.isFinite(n) ? n.toFixed(d) : '');
+          const fmtMoney = (n, unitSuffix) => {
+            if (n === null || !Number.isFinite(n) || n < 0) return '—';
+            if (currency === 'JPY') return '¥' + Math.round(n).toLocaleString('en-US') + (unitSuffix || '');
+            const sym = currency === 'EUR' ? '€' : '$';
+            return (currency === 'EUR' ? n.toFixed(2) + ' ' + sym : sym + n.toFixed(2)) + (unitSuffix || '');
+          };
+
+          function setCostEmpty() {
+            $('alCostKm').textContent = '—';
+            $('alCost100Km').textContent = '—';
+            $('alCostMi').textContent = '—';
+            $('alCostYear').textContent = '—';
+          }
+
+          function updateCosts() {
+            const price = pos($('alPrice').value);
+            const annual = pos($('alAnnualDist').value);
+            const per100 = mode === 'fuel' ? activeL100 : activeKwh100;
+            if (price === null || per100 === null || per100 <= 0 || !Number.isFinite(per100)) {
+              setCostEmpty();
+              return;
+            }
+            const cost100km = price * per100;
+            const costKm = cost100km / 100.0;
+            const costMi = costKm * KM_PER_MI;
+            $('alCostKm').textContent = fmtMoney(costKm, '');
+            $('alCost100Km').textContent = fmtMoney(cost100km, '');
+            $('alCostMi').textContent = fmtMoney(costMi, '');
+            $('alCostYear').textContent = annual !== null ? fmtMoney(costKm * annual, '') : '—';
+          }
+
+          function setFuelFromL100(val, sourceId) {
+            if (syncing) return;
+            syncing = true;
+            if (val === null) {
+              activeL100 = null;
+              if (sourceId !== 'alL100') $('alL100').value = '';
+              if (sourceId !== 'alKmL') $('alKmL').value = '';
+              if (sourceId !== 'alMpgUs') $('alMpgUs').value = '';
+              if (sourceId !== 'alMpgUk') $('alMpgUk').value = '';
+              $('alFuelFormula').textContent = 'Enter a positive value in any field above.';
+            } else {
+              activeL100 = val;
+              const kml = 100.0 / val;
+              const mpgUs = MPG_US_FACTOR / val;
+              const mpgUk = MPG_UK_FACTOR / val;
+              if (sourceId !== 'alL100') $('alL100').value = fmt(val, 2);
+              if (sourceId !== 'alKmL') $('alKmL').value = fmt(kml, 2);
+              if (sourceId !== 'alMpgUs') $('alMpgUs').value = fmt(mpgUs, 2);
+              if (sourceId !== 'alMpgUk') $('alMpgUk').value = fmt(mpgUk, 2);
+              $('alFuelFormula').textContent =
+                `${fmt(val, 2)} L/100km = ${fmt(kml, 2)} km/L = ${fmt(mpgUs, 2)} MPG (US) = ${fmt(mpgUk, 2)} MPG (UK)`;
+            }
+            syncing = false;
+            updateCosts();
+          }
+
+          function setEvFromKwh100(val, sourceId) {
+            if (syncing) return;
+            syncing = true;
+            if (val === null) {
+              activeKwh100 = null;
+              if (sourceId !== 'alKwh100') $('alKwh100').value = '';
+              if (sourceId !== 'alKmKwh') $('alKmKwh').value = '';
+              if (sourceId !== 'alMiKwh') $('alMiKwh').value = '';
+              $('alEvFormula').textContent = 'Enter a positive value in any field above.';
+            } else {
+              activeKwh100 = val;
+              const kmKwh = 100.0 / val;
+              const miKwh = kmKwh / KM_PER_MI;
+              if (sourceId !== 'alKwh100') $('alKwh100').value = fmt(val, 2);
+              if (sourceId !== 'alKmKwh') $('alKmKwh').value = fmt(kmKwh, 2);
+              if (sourceId !== 'alMiKwh') $('alMiKwh').value = fmt(miKwh, 2);
+              $('alEvFormula').textContent =
+                `${fmt(val, 2)} kWh/100km = ${fmt(kmKwh, 2)} km/kWh = ${fmt(miKwh, 2)} mi/kWh`;
+            }
+            syncing = false;
+            updateCosts();
+          }
+
+          function syncUnitLabels() {
+            const sym = currency === 'JPY' ? '¥' : (currency === 'EUR' ? '€' : '$');
+            const denom = mode === 'fuel' ? 'L' : 'kWh';
+            $('alPriceLabel').textContent = mode === 'fuel' ? 'Fuel Price (per Liter)' : 'Electricity Price (per kWh)';
+            $('alPriceUnit').textContent = `${sym}/${denom}`;
+          }
+
+          document.querySelectorAll('[data-al-tab]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              mode = btn.dataset.alTab;
+              document.querySelectorAll('[data-al-tab]').forEach((b) => {
+                const active = b.dataset.alTab === mode;
+                b.classList.toggle('is-active', active);
+                b.setAttribute('aria-selected', active ? 'true' : 'false');
+              });
+              $('alPanelFuel').style.display = mode === 'fuel' ? '' : 'none';
+              $('alPanelEv').style.display = mode === 'ev' ? '' : 'none';
+              if (mode === 'ev' && pos($('alPrice').value) === 1.65) {
+                $('alPrice').value = currency === 'JPY' ? '31' : '0.28';
+              } else if (mode === 'fuel' && (pos($('alPrice').value) === 0.28 || pos($('alPrice').value) === 31)) {
+                $('alPrice').value = currency === 'JPY' ? '170' : '1.65';
+              }
+              syncUnitLabels();
+              updateCosts();
+            });
+          });
+
+          document.querySelectorAll('[data-al-cur]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              currency = btn.dataset.alCur;
+              document.querySelectorAll('[data-al-cur]').forEach((b) => {
+                b.classList.toggle('is-active', b.dataset.alCur === currency);
+              });
+              if (currency === 'JPY') {
+                $('alPrice').value = mode === 'fuel' ? '170' : '31';
+              } else if (currency === 'EUR') {
+                $('alPrice').value = mode === 'fuel' ? '1.78' : '0.32';
+              } else {
+                $('alPrice').value = mode === 'fuel' ? '0.95' : '0.16';
+              }
+              syncUnitLabels();
+              updateCosts();
+            });
+          });
+
+          document.querySelectorAll('[data-al-fpreset]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              document.querySelectorAll('[data-al-fpreset],[data-al-mpg]').forEach((b) => b.classList.remove('is-active'));
+              btn.classList.add('is-active');
+              setFuelFromL100(parseFloat(btn.dataset.alFpreset), '');
+            });
+          });
+          document.querySelectorAll('[data-al-mpg]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              document.querySelectorAll('[data-al-fpreset],[data-al-mpg]').forEach((b) => b.classList.remove('is-active'));
+              btn.classList.add('is-active');
+              setFuelFromL100(MPG_US_FACTOR / parseFloat(btn.dataset.alMpg), '');
+            });
+          });
+          document.querySelectorAll('[data-al-epreset]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              document.querySelectorAll('[data-al-epreset],[data-al-mikwh]').forEach((b) => b.classList.remove('is-active'));
+              btn.classList.add('is-active');
+              setEvFromKwh100(parseFloat(btn.dataset.alEpreset), '');
+            });
+          });
+          document.querySelectorAll('[data-al-mikwh]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              document.querySelectorAll('[data-al-epreset],[data-al-mikwh]').forEach((b) => b.classList.remove('is-active'));
+              btn.classList.add('is-active');
+              setEvFromKwh100(100.0 / (parseFloat(btn.dataset.alMikwh) * KM_PER_MI), '');
+            });
+          });
+
+          $('alL100').addEventListener('input', (e) => setFuelFromL100(pos(e.target.value), 'alL100'));
+          $('alKmL').addEventListener('input', (e) => {
+            const v = pos(e.target.value);
+            setFuelFromL100(v === null ? null : 100.0 / v, 'alKmL');
+          });
+          $('alMpgUs').addEventListener('input', (e) => {
+            const v = pos(e.target.value);
+            setFuelFromL100(v === null ? null : MPG_US_FACTOR / v, 'alMpgUs');
+          });
+          $('alMpgUk').addEventListener('input', (e) => {
+            const v = pos(e.target.value);
+            setFuelFromL100(v === null ? null : MPG_UK_FACTOR / v, 'alMpgUk');
+          });
+
+          $('alKwh100').addEventListener('input', (e) => setEvFromKwh100(pos(e.target.value), 'alKwh100'));
+          $('alKmKwh').addEventListener('input', (e) => {
+            const v = pos(e.target.value);
+            setEvFromKwh100(v === null ? null : 100.0 / v, 'alKmKwh');
+          });
+          $('alMiKwh').addEventListener('input', (e) => {
+            const v = pos(e.target.value);
+            setEvFromKwh100(v === null ? null : 100.0 / (v * KM_PER_MI), 'alMiKwh');
+          });
+
+          $('alPrice').addEventListener('input', updateCosts);
+          $('alAnnualDist').addEventListener('input', updateCosts);
+
+          syncUnitLabels();
+          updateCosts();
+        })();
+        </script>
+        <div class="cta-strip">
+          <div class="cta-strip-copy">
+            <strong>Track real fill-ups, receipts &amp; reminders 100% offline</strong>
+            <span>Manage unlimited cars, motorcycles, kei cars, and EVs with no login, no GPS tracking, and printable A4 PDF service history.</span>
+          </div>
+          <a href="https://play.google.com/store/apps/details?id=click.neilstudio.autolog&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlanding" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+            Get AutoLog on Google Play &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULAS & METHOD -->
+    <section class="section" id="formulas">
+      <div class="container">
+        <div class="section-header-stack">
+          <div class="section-tag">Reference Formulas</div>
+          <h2 class="section-title">Fuel &amp; EV Efficiency Conversion Formulas</h2>
+          <p class="section-desc">Exact math shared between the browser converter above and the AutoLog Android app.</p>
+        </div>
+        <div class="formula-grid">
+          <div class="formula-card">
+            <h3>L/100km to km/L</h3>
+            <div class="formula-box">km/L = 100 / (L/100km)</div>
+            <p class="formula-note">Reciprocal relation between European consumption and Japanese fuel economy.</p>
+          </div>
+          <div class="formula-card">
+            <h3>L/100km to MPG (US / UK)</h3>
+            <div class="formula-box">MPG_US = 235.214583 / (L/100km)  |  MPG_UK = 282.480936 / (L/100km)</div>
+            <p class="formula-note">Uses exact US gallon (3.785 L) and Imperial gallon (4.546 L) constants.</p>
+          </div>
+          <div class="formula-card">
+            <h3>EV Efficiency (kWh)</h3>
+            <div class="formula-box">km/kWh = 100 / (kWh/100km)  |  mi/kWh = (km/kWh) / 1.609344</div>
+            <p class="formula-note">Switches cleanly inside AutoLog whenever you select Electric / EV fuel type.</p>
+          </div>
+          <div class="formula-card">
+            <h3>Cost per Distance</h3>
+            <div class="formula-box">Cost/km = (Price × L/100km) / 100  |  Cost/mi = Cost/km × 1.609344</div>
+            <p class="formula-note">Calculates running cost per kilometer, 100 km, mile, and estimated annual spend.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SCREENSHOTS -->
+    <section class="section section-subtle" id="screenshots">
+      <div class="container">
+        <div class="section-header-stack">
+          <div class="section-tag">Android App UI</div>
+          <h2 class="section-title">AutoLog — Car Maintenance Log Screenshots</h2>
+          <p class="section-desc">Clean, jobsite-ready Android screens built for instant results with zero clutter.</p>
+        </div>
+
+        <div class="screenshots-grid">
+          <figure class="screenshot-card">
+            <img src="../../assets/screenshots/autolog/01_dashboard.png" alt="AutoLog dashboard showing unlimited free vehicles, manual ODO card, and no GPS tracking" loading="lazy">
+            <figcaption class="screenshot-caption">Unlimited Vehicles Free • 3s Manual ODO • No GPS</figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="../../assets/screenshots/autolog/02_reminders.png" alt="AutoLog service reminders with green, amber, and red status bars by date or mileage" loading="lazy">
+            <figcaption class="screenshot-caption">Smart Oil Change &amp; Inspection Reminders</figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="../../assets/screenshots/autolog/03_maintenance_form.png" alt="AutoLog maintenance log form with 4 core fields and receipt photo section" loading="lazy">
+            <figcaption class="screenshot-caption">Log Service in 4 Core Fields + Receipt Photos</figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="../../assets/screenshots/autolog/04_fuel_ev.png" alt="AutoLog fuel and EV charging tracker with partial-fill support and efficiency stats" loading="lazy">
+            <figcaption class="screenshot-caption">Fuel &amp; EV (kWh) Tracking with Partial-Fill Math</figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="../../assets/screenshots/autolog/05_stats_pdf.png" alt="AutoLog monthly cost chart, category breakdown, and A4 PDF and CSV export" loading="lazy">
+            <figcaption class="screenshot-caption">Monthly Cost Analytics &amp; A4 PDF Logbook Export</figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="../../assets/screenshots/autolog/06_backup_offline.png" alt="AutoLog settings with 1-tap ZIP/JSON local backup and offline privacy summary" loading="lazy">
+            <figcaption class="screenshot-caption">1-Tap ZIP / JSON Backup &amp; No Login Required</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CHANGELOG -->
+    <section class="section section-subtle" id="changelog">
+      <div class="container">
+        <div class="section-header-stack">
+          <div class="section-tag">Release History</div>
+          <h2 class="section-title">Changelog</h2>
+        </div>
+        <div class="changelog-list">
+          <div class="changelog-item">
+            <div class="changelog-head">
+              <span class="version-tag">v1.0.0</span>
+              <span class="changelog-date">Initial Release</span>
+            </div>
+            <ul>
+              <li>Unlimited free vehicles (cars, kei cars, motorcycles, trucks, and EVs) stored 100% locally with no account or GPS tracking.</li>
+              <li>Progressive 4-field maintenance log with regional presets (JA/EN/DE/FR), preserved past dates, receipt photo compression, and smart date/ODO reminders.</li>
+              <li>Fuel &amp; EV (kWh) mileage log with 2-way unit price sync, partial-fill accumulation, monthly/category cost charts, A4 PDF logbook &amp; UTF-8 CSV export.</li>
+              <li>1-tap local ZIP/JSON backup &amp; restore with Merge/Replace preview, Demo Mode, Light/Dark Mode, and 4-language UI (EN, JA, DE, FR).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOPIC SILO GUIDES -->
+    <section class="section" id="guides">
+      <div class="container">
+        <div class="section-header-stack">
+          <div class="section-tag">Field Reference</div>
+          <h2 class="section-title">Printable Car Maintenance Guides (EN / JA / DE / FR)</h2>
+          <p class="section-desc">Localized inspection checklists, printable logbook alternatives, and PDF export guides inside the AutoLog topic silo.</p>
+        </div>
+        <div class="guides-grid">
+          <a href="car-maintenance-log-printable-template.html" class="guide-card">
+            <h3>Car Maintenance Log Template: Printable &amp; App Alternative</h3>
+            <p>Replace messy auto maintenance spreadsheets or paper logs with clean offline tracking and printable A4 PDF/CSV export.</p>
+            <span>Read reference &rarr;</span>
+          </a>
+          <a href="ja-24-month-inspection-maintenance-log.html" class="guide-card">
+            <h3>24ヶ月点検・軽自動車の整備記録簿と車検準備ガイド</h3>
+            <p>普通車・軽自動車の車検・24ヶ月点検・オイル交換の整備記録簿をオフラインで管理し、A4 PDFで出力する方法を解説。</p>
+            <span>Read reference &rarr;</span>
+          </a>
+          <a href="de-serviceheft-scheckheft-auto.html" class="guide-card">
+            <h3>Auto-Serviceheft &amp; Scheckheft: Digital pflegen als PDF</h3>
+            <p>Lückenlose HU/AU (TÜV)-, Ölwechsel- und Beleg-Dokumentation offline ohne Konto – ideal für den Fahrzeugverkauf.</p>
+            <span>Read reference &rarr;</span>
+          </a>
+          <a href="fr-carnet-entretien-voiture-pdf.html" class="guide-card">
+            <h3>Carnet d&#x27;entretien voiture à télécharger &amp; imprimer (PDF)</h3>
+            <p>Remplacez la fiche entretien papier par un carnet PDF A4 clair pour vos vidanges, contrôle technique et factures.</p>
+            <span>Read reference &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ & BOTTOM CTA -->
+    <section class="section section-subtle" id="faq">
+      <div class="container">
+        <div class="section-header-stack">
+          <div class="section-tag">FAQ</div>
+          <h2 class="section-title">AutoLog — Car Maintenance Log FAQ</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Does AutoLog require GPS location or an account?</h3>
+            <p>No. AutoLog works 100% offline with no login and never requests GPS location or storage permissions. You update your odometer manually in seconds.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How many vehicles can I track for free?</h3>
+            <p>Unlimited. Cars, motorcycles, kei cars, trucks, and EVs are all free with no 1-car or 2-car cap.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Can I export my car service history when selling my car?</h3>
+            <p>Yes. Export a clean A4 PDF service history logbook or UTF-8 CSV spreadsheet anytime, plus a full local ZIP backup containing your receipt photos.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How does AutoLog stay free without subscriptions?</h3>
+            <p>AutoLog uses light, non-intrusive Google AdMob ads (with EEA/UK UMP consent controls) and offers an optional one-time Remove Ads Lifetime upgrade. No subscription, ever.</p>
+          </div>
+        </div>
+
+        <div class="cta-strip" style="margin-top: 24px;">
+          <div class="cta-strip-copy">
+            <strong>Run AutoLog — Car Maintenance Log 100% Offline</strong>
+            <span>Download AutoLog — Car Maintenance Log on Google Play — Android 7.0+, no login required.</span>
+          </div>
+          <a href="https://play.google.com/store/apps/details?id=click.neilstudio.autolog&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlanding" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+            Get it on Google Play &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h4>NeilStudio</h4>
+          <p>Mobile technology and digital media studio building Android utilities, Wear OS watch faces, and cross-platform content.</p>
+        </div>
+        <div class="footer-col">
+          <h5>This App</h5>
+          <ul class="footer-links">
+            <li><a href="https://play.google.com/store/apps/details?id=click.neilstudio.autolog&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlanding" target="_blank" rel="noopener noreferrer">Google Play Store</a></li>
+            <li><a href="#screenshots">Screenshots</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="car-maintenance-log-printable-template.html">Car Maintenance Log Template: Printable &amp; App Alternative</a></li>
+            <li><a href="ja-24-month-inspection-maintenance-log.html">24ヶ月点検・軽自動車の整備記録簿と車検準備ガイド</a></li>
+            <li><a href="de-serviceheft-scheckheft-auto.html">Auto-Serviceheft &amp; Scheckheft: Digital pflegen als PDF</a></li>
+            <li><a href="fr-carnet-entretien-voiture-pdf.html">Carnet d&#x27;entretien voiture à télécharger &amp; imprimer (PDF)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Directory</h5>
+          <ul class="footer-links">
+            <li><a href="../../index.html">Home</a></li>
+            <li><a href="../index.html">All Apps</a></li>
+            <li><a href="mailto:neilstudio.feedback@gmail.com">Support Email</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 NeilStudio (<a href="https://neilstudio.click/">neilstudio.click</a>). All rights reserved.</div>
+        <div><a href="privacy.html">Privacy Policy</a> &bull; <a href="mailto:neilstudio.feedback@gmail.com">neilstudio.feedback@gmail.com</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    if (navToggle && navMenu) {
+      navToggle.addEventListener('click', () => navMenu.classList.toggle('is-active'));
+      navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => navMenu.classList.remove('is-active'));
+      });
+    }
+  </script>
+</body>
+</html>
